@@ -1,0 +1,1120 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<results>
+  <modules>
+    <module id="3E9D145FCDE4B24497AF46A61595F0009D60B2B7" name="EventManagementAPI.Tests.dll" path="EventManagementAPI.Tests.dll" block_coverage="99.63" line_coverage="98.72" blocks_covered="541" blocks_not_covered="2" lines_covered="154" lines_partially_covered="2" lines_not_covered="0">
+      <functions>
+        <function id="8284" token="0x6000003" name="SetUp()" namespace="EventManagementAPI.Tests" type_name="AuthServiceTests" block_coverage="100.00" line_coverage="100.00" blocks_covered="8" blocks_not_covered="0" lines_covered="6" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="0" start_line="19" end_line="19" start_column="5" end_column="6" covered="yes" />
+            <range source_id="0" start_line="20" end_line="20" start_column="9" end_column="55" covered="yes" />
+            <range source_id="0" start_line="21" end_line="21" start_column="9" end_column="55" covered="yes" />
+            <range source_id="0" start_line="22" end_line="22" start_column="9" end_column="54" covered="yes" />
+            <range source_id="0" start_line="23" end_line="23" start_column="9" end_column="110" covered="yes" />
+            <range source_id="0" start_line="24" end_line="24" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8648" token="0x6000008" name="AuthServiceTests()" namespace="EventManagementAPI.Tests" type_name="AuthServiceTests" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="4" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="0" start_line="12" end_line="12" start_column="5" end_column="59" covered="yes" />
+            <range source_id="0" start_line="13" end_line="13" start_column="5" end_column="59" covered="yes" />
+            <range source_id="0" start_line="14" end_line="14" start_column="5" end_column="58" covered="yes" />
+            <range source_id="0" start_line="15" end_line="15" start_column="5" end_column="46" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8688" token="0x6000009" name="EventModel_AssignsPropertiesCorrectly()" namespace="EventManagementAPI.Tests" type_name="BasicTests" block_coverage="100.00" line_coverage="100.00" blocks_covered="27" blocks_not_covered="0" lines_covered="16" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="11" end_line="11" start_column="5" end_column="6" covered="yes" />
+            <range source_id="1" start_line="12" end_line="19" start_column="9" end_column="11" covered="yes" />
+            <range source_id="1" start_line="21" end_line="21" start_column="9" end_column="44" covered="yes" />
+            <range source_id="1" start_line="22" end_line="22" start_column="9" end_column="60" covered="yes" />
+            <range source_id="1" start_line="23" end_line="23" start_column="9" end_column="66" covered="yes" />
+            <range source_id="1" start_line="24" end_line="24" start_column="9" end_column="61" covered="yes" />
+            <range source_id="1" start_line="25" end_line="25" start_column="9" end_column="75" covered="yes" />
+            <range source_id="1" start_line="26" end_line="26" start_column="9" end_column="45" covered="yes" />
+            <range source_id="1" start_line="27" end_line="27" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8916" token="0x600000a" name="BookingModel_AssignsPropertiesCorrectly()" namespace="EventManagementAPI.Tests" type_name="BasicTests" block_coverage="100.00" line_coverage="100.00" blocks_covered="49" blocks_not_covered="0" lines_covered="19" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="31" end_line="31" start_column="5" end_column="6" covered="yes" />
+            <range source_id="1" start_line="32" end_line="32" start_column="9" end_column="169" covered="yes" />
+            <range source_id="1" start_line="33" end_line="33" start_column="9" end_column="149" covered="yes" />
+            <range source_id="1" start_line="35" end_line="43" start_column="9" end_column="11" covered="yes" />
+            <range source_id="1" start_line="45" end_line="45" start_column="9" end_column="49" covered="yes" />
+            <range source_id="1" start_line="46" end_line="46" start_column="9" end_column="58" covered="yes" />
+            <range source_id="1" start_line="47" end_line="47" start_column="9" end_column="52" covered="yes" />
+            <range source_id="1" start_line="48" end_line="48" start_column="9" end_column="58" covered="yes" />
+            <range source_id="1" start_line="49" end_line="49" start_column="9" end_column="52" covered="yes" />
+            <range source_id="1" start_line="50" end_line="50" start_column="9" end_column="89" covered="yes" />
+            <range source_id="1" start_line="51" end_line="51" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="9335" token="0x600000c" name="SetUp()" namespace="EventManagementAPI.Tests" type_name="BookingServiceTests" block_coverage="100.00" line_coverage="100.00" blocks_covered="6" blocks_not_covered="0" lines_covered="5" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="2" start_line="18" end_line="18" start_column="5" end_column="6" covered="yes" />
+            <range source_id="2" start_line="19" end_line="19" start_column="9" end_column="61" covered="yes" />
+            <range source_id="2" start_line="20" end_line="20" start_column="9" end_column="57" covered="yes" />
+            <range source_id="2" start_line="21" end_line="21" start_column="9" end_column="98" covered="yes" />
+            <range source_id="2" start_line="22" end_line="22" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="9600" token="0x6000010" name="BookingServiceTests()" namespace="EventManagementAPI.Tests" type_name="BookingServiceTests" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="3" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="2" start_line="12" end_line="12" start_column="5" end_column="65" covered="yes" />
+            <range source_id="2" start_line="13" end_line="13" start_column="5" end_column="61" covered="yes" />
+            <range source_id="2" start_line="14" end_line="14" start_column="5" end_column="52" covered="yes" />
+          </ranges>
+        </function>
+        <function id="9632" token="0x6000011" name="GenerateToken_ReturnsValidJwt_WhenConfigurationIsPresent()" namespace="EventManagementAPI.Tests" type_name="JwtTokenServiceTests" block_coverage="100.00" line_coverage="100.00" blocks_covered="39" blocks_not_covered="0" lines_covered="18" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="3" start_line="14" end_line="14" start_column="5" end_column="6" covered="yes" />
+            <range source_id="3" start_line="15" end_line="22" start_column="9" end_column="22" covered="yes" />
+            <range source_id="3" start_line="24" end_line="24" start_column="9" end_column="58" covered="yes" />
+            <range source_id="3" start_line="25" end_line="25" start_column="9" end_column="135" covered="yes" />
+            <range source_id="3" start_line="27" end_line="27" start_column="9" end_column="49" covered="yes" />
+            <range source_id="3" start_line="29" end_line="29" start_column="9" end_column="55" covered="yes" />
+            <range source_id="3" start_line="30" end_line="30" start_column="9" end_column="69" covered="yes" />
+            <range source_id="3" start_line="31" end_line="31" start_column="9" end_column="59" covered="yes" />
+            <range source_id="3" start_line="32" end_line="32" start_column="9" end_column="66" covered="yes" />
+            <range source_id="3" start_line="33" end_line="33" start_column="9" end_column="161" covered="yes" />
+            <range source_id="3" start_line="34" end_line="34" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="9952" token="0x6000012" name="GenerateToken_Throws_WhenJwtSettingsMissing()" namespace="EventManagementAPI.Tests" type_name="JwtTokenServiceTests" block_coverage="100.00" line_coverage="100.00" blocks_covered="15" blocks_not_covered="0" lines_covered="6" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="3" start_line="38" end_line="38" start_column="5" end_column="6" covered="yes" />
+            <range source_id="3" start_line="39" end_line="39" start_column="9" end_column="64" covered="yes" />
+            <range source_id="3" start_line="40" end_line="40" start_column="9" end_column="58" covered="yes" />
+            <range source_id="3" start_line="42" end_line="42" start_column="9" end_column="134" covered="yes" />
+            <range source_id="3" start_line="44" end_line="44" start_column="9" end_column="90" covered="yes" />
+            <range source_id="3" start_line="45" end_line="45" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="10123" token="0x6000016" name="&lt;RegisterAsync_ReturnsSuccess_WhenUserDoesNotExistAndRoleFound&gt;b__5_3(EventManagementAPI.Models.User)" namespace="EventManagementAPI.Tests" type_name="AuthServiceTests.&lt;&gt;c" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="0" start_line="39" end_line="39" start_column="101" end_column="105" covered="yes" />
+          </ranges>
+        </function>
+        <function id="10172" token="0x600001c" name="MoveNext()" namespace="EventManagementAPI.Tests" type_name="AuthServiceTests.&lt;LoginAsync_ReturnsFailure_WhenPasswordIsInvalid&gt;d__8" block_coverage="100.00" line_coverage="100.00" blocks_covered="44" blocks_not_covered="0" lines_covered="10" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="0" start_line="81" end_line="81" start_column="5" end_column="6" covered="yes" />
+            <range source_id="0" start_line="82" end_line="82" start_column="9" end_column="87" covered="yes" />
+            <range source_id="0" start_line="83" end_line="83" start_column="9" end_column="295" covered="yes" />
+            <range source_id="0" start_line="85" end_line="85" start_column="9" end_column="105" covered="yes" />
+            <range source_id="0" start_line="87" end_line="87" start_column="9" end_column="61" covered="yes" />
+            <range source_id="0" start_line="89" end_line="89" start_column="9" end_column="47" covered="yes" />
+            <range source_id="0" start_line="90" end_line="90" start_column="9" end_column="45" covered="yes" />
+            <range source_id="0" start_line="91" end_line="91" start_column="9" end_column="43" covered="yes" />
+            <range source_id="0" start_line="92" end_line="92" start_column="9" end_column="81" covered="yes" />
+            <range source_id="0" start_line="93" end_line="93" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="10908" token="0x600001f" name="MoveNext()" namespace="EventManagementAPI.Tests" type_name="AuthServiceTests.&lt;LoginAsync_ReturnsSuccess_WhenCredentialsAreValid&gt;d__7" block_coverage="100.00" line_coverage="100.00" blocks_covered="56" blocks_not_covered="0" lines_covered="11" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="0" start_line="64" end_line="64" start_column="5" end_column="6" covered="yes" />
+            <range source_id="0" start_line="65" end_line="65" start_column="9" end_column="92" covered="yes" />
+            <range source_id="0" start_line="66" end_line="66" start_column="9" end_column="298" covered="yes" />
+            <range source_id="0" start_line="68" end_line="68" start_column="9" end_column="105" covered="yes" />
+            <range source_id="0" start_line="69" end_line="69" start_column="9" end_column="86" covered="yes" />
+            <range source_id="0" start_line="71" end_line="71" start_column="9" end_column="61" covered="yes" />
+            <range source_id="0" start_line="73" end_line="73" start_column="9" end_column="46" covered="yes" />
+            <range source_id="0" start_line="74" end_line="74" start_column="9" end_column="62" covered="yes" />
+            <range source_id="0" start_line="75" end_line="75" start_column="9" end_column="57" covered="yes" />
+            <range source_id="0" start_line="76" end_line="76" start_column="9" end_column="69" covered="yes" />
+            <range source_id="0" start_line="77" end_line="77" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="11796" token="0x6000022" name="MoveNext()" namespace="EventManagementAPI.Tests" type_name="AuthServiceTests.&lt;RegisterAsync_ReturnsFailure_WhenUserAlreadyExists&gt;d__6" block_coverage="100.00" line_coverage="100.00" blocks_covered="44" blocks_not_covered="0" lines_covered="8" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="0" start_line="50" end_line="50" start_column="5" end_column="6" covered="yes" />
+            <range source_id="0" start_line="51" end_line="51" start_column="9" end_column="126" covered="yes" />
+            <range source_id="0" start_line="53" end_line="53" start_column="9" end_column="107" covered="yes" />
+            <range source_id="0" start_line="55" end_line="55" start_column="9" end_column="64" covered="yes" />
+            <range source_id="0" start_line="57" end_line="57" start_column="9" end_column="47" covered="yes" />
+            <range source_id="0" start_line="58" end_line="58" start_column="9" end_column="85" covered="yes" />
+            <range source_id="0" start_line="59" end_line="59" start_column="9" end_column="87" covered="yes" />
+            <range source_id="0" start_line="60" end_line="60" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="12552" token="0x6000025" name="MoveNext()" namespace="EventManagementAPI.Tests" type_name="AuthServiceTests.&lt;RegisterAsync_ReturnsSuccess_WhenUserDoesNotExistAndRoleFound&gt;d__5" block_coverage="100.00" line_coverage="100.00" blocks_covered="108" blocks_not_covered="0" lines_covered="16" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="0" start_line="28" end_line="28" start_column="5" end_column="6" covered="yes" />
+            <range source_id="0" start_line="29" end_line="35" start_column="9" end_column="11" covered="yes" />
+            <range source_id="0" start_line="37" end_line="37" start_column="9" end_column="108" covered="yes" />
+            <range source_id="0" start_line="38" end_line="38" start_column="9" end_column="125" covered="yes" />
+            <range source_id="0" start_line="39" end_line="39" start_column="9" end_column="107" covered="yes" />
+            <range source_id="0" start_line="41" end_line="41" start_column="9" end_column="64" covered="yes" />
+            <range source_id="0" start_line="43" end_line="43" start_column="9" end_column="46" covered="yes" />
+            <range source_id="0" start_line="44" end_line="44" start_column="9" end_column="81" covered="yes" />
+            <range source_id="0" start_line="45" end_line="45" start_column="9" end_column="204" covered="yes" />
+            <range source_id="0" start_line="46" end_line="46" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="14008" token="0x600002c" name="MoveNext()" namespace="EventManagementAPI.Tests" type_name="BookingServiceTests.&lt;BookEventAsync_ReturnsFailure_WhenBookingAlreadyExists&gt;d__6" block_coverage="100.00" line_coverage="100.00" blocks_covered="44" blocks_not_covered="0" lines_covered="10" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="2" start_line="58" end_line="58" start_column="5" end_column="6" covered="yes" />
+            <range source_id="2" start_line="59" end_line="59" start_column="9" end_column="25" covered="yes" />
+            <range source_id="2" start_line="60" end_line="60" start_column="9" end_column="24" covered="yes" />
+            <range source_id="2" start_line="62" end_line="62" start_column="9" end_column="198" covered="yes" />
+            <range source_id="2" start_line="63" end_line="63" start_column="9" end_column="97" covered="yes" />
+            <range source_id="2" start_line="65" end_line="65" start_column="9" end_column="76" covered="yes" />
+            <range source_id="2" start_line="67" end_line="67" start_column="9" end_column="47" covered="yes" />
+            <range source_id="2" start_line="68" end_line="68" start_column="9" end_column="88" covered="yes" />
+            <range source_id="2" start_line="69" end_line="69" start_column="9" end_column="46" covered="yes" />
+            <range source_id="2" start_line="70" end_line="70" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="14788" token="0x600002f" name="MoveNext()" namespace="EventManagementAPI.Tests" type_name="BookingServiceTests.&lt;BookEventAsync_ReturnsFailure_WhenEventDoesNotExist&gt;d__5" block_coverage="100.00" line_coverage="100.00" blocks_covered="21" blocks_not_covered="0" lines_covered="7" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="2" start_line="46" end_line="46" start_column="5" end_column="6" covered="yes" />
+            <range source_id="2" start_line="47" end_line="47" start_column="9" end_column="102" covered="yes" />
+            <range source_id="2" start_line="49" end_line="49" start_column="9" end_column="66" covered="yes" />
+            <range source_id="2" start_line="51" end_line="51" start_column="9" end_column="47" covered="yes" />
+            <range source_id="2" start_line="52" end_line="52" start_column="9" end_column="69" covered="yes" />
+            <range source_id="2" start_line="53" end_line="53" start_column="9" end_column="46" covered="yes" />
+            <range source_id="2" start_line="54" end_line="54" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="15256" token="0x6000032" name="MoveNext()" namespace="EventManagementAPI.Tests" type_name="BookingServiceTests.&lt;BookEventAsync_ReturnsSuccess_WhenEventExistsAndNotAlreadyBooked&gt;d__4" block_coverage="98.51" line_coverage="92.86" blocks_covered="66" blocks_not_covered="1" lines_covered="13" lines_partially_covered="1" lines_not_covered="0">
+          <ranges>
+            <range source_id="2" start_line="26" end_line="26" start_column="5" end_column="6" covered="yes" />
+            <range source_id="2" start_line="27" end_line="27" start_column="9" end_column="25" covered="yes" />
+            <range source_id="2" start_line="28" end_line="28" start_column="9" end_column="24" covered="yes" />
+            <range source_id="2" start_line="29" end_line="29" start_column="9" end_column="146" covered="yes" />
+            <range source_id="2" start_line="30" end_line="30" start_column="9" end_column="142" covered="yes" />
+            <range source_id="2" start_line="32" end_line="32" start_column="9" end_column="95" covered="yes" />
+            <range source_id="2" start_line="33" end_line="33" start_column="9" end_column="98" covered="yes" />
+            <range source_id="2" start_line="34" end_line="34" start_column="9" end_column="111" covered="yes" />
+            <range source_id="2" start_line="36" end_line="36" start_column="9" end_column="76" covered="yes" />
+            <range source_id="2" start_line="38" end_line="38" start_column="9" end_column="46" covered="yes" />
+            <range source_id="2" start_line="39" end_line="39" start_column="9" end_column="50" covered="yes" />
+            <range source_id="2" start_line="40" end_line="40" start_column="9" end_column="70" covered="partial" />
+            <range source_id="2" start_line="41" end_line="41" start_column="9" end_column="82" covered="yes" />
+            <range source_id="2" start_line="42" end_line="42" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="16335" token="0x6000036" name="&lt;GenerateToken_ReturnsValidJwt_WhenConfigurationIsPresent&gt;b__0_0(System.Security.Claims.Claim)" namespace="EventManagementAPI.Tests" type_name="JwtTokenServiceTests.&lt;&gt;c" block_coverage="100.00" line_coverage="100.00" blocks_covered="8" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="3" start_line="33" end_line="33" start_column="85" end_column="158" covered="yes" />
+          </ranges>
+        </function>
+        <function id="16383" token="0x6000038" name="&lt;GenerateToken_Throws_WhenJwtSettingsMissing&gt;b__0()" namespace="EventManagementAPI.Tests" type_name="JwtTokenServiceTests.&lt;&gt;c__DisplayClass1_0" block_coverage="50.00" line_coverage="0.00" blocks_covered="1" blocks_not_covered="1" lines_covered="0" lines_partially_covered="1" lines_not_covered="0">
+          <ranges>
+            <range source_id="3" start_line="44" end_line="44" start_column="27" end_column="54" covered="partial" />
+          </ranges>
+        </function>
+      </functions>
+      <source_files>
+        <source_file id="0" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\EventManagementAPI.Tests\Tests\AuthServiceTests.cs" checksum_type="SHA256" checksum="3253EC257CE59B6C0BC292AA570F465EE9F48659B69F1C21CC67150E28DA8224" />
+        <source_file id="1" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\EventManagementAPI.Tests\Tests\BasicTests.cs" checksum_type="SHA256" checksum="573237CD4ABBCD4698A7D3EC4D433045AAFAB63ED699A0082F234539BD02C3EA" />
+        <source_file id="2" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\EventManagementAPI.Tests\Tests\BookingServiceTests.cs" checksum_type="SHA256" checksum="82C7A7322DE1EB1EC52955342490A84B6A7E491AF60E114AE02510D18615D038" />
+        <source_file id="3" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\EventManagementAPI.Tests\Tests\JwtTokenServiceTests.cs" checksum_type="SHA256" checksum="EE5581F5324B2764AA7002E441EFC18ABB66E8B9A44BD0A0067EE7DE249E20DF" />
+      </source_files>
+      <skipped_functions>
+        <skipped_function id="8272" original_id="8272" token="0x6000001" name="Main(string[])" type_name="AutoGeneratedProgram" reason="attribute_excluded" />
+      </skipped_functions>
+    </module>
+    <module id="9FFAA62913032C4693B35C289758CA131E3B1FDE" name="EventManagementAPI.dll" path="EventManagementAPI.dll" block_coverage="14.75" line_coverage="18.60" blocks_covered="131" blocks_not_covered="757" lines_covered="104" lines_partially_covered="3" lines_not_covered="452">
+      <functions>
+        <function id="8688" token="0x600000f" name="&lt;Main&gt;$(string[])" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="84" lines_covered="0" lines_partially_covered="0" lines_not_covered="100">
+          <ranges>
+            <range source_id="0" start_line="9" end_line="9" start_column="1" end_column="50" covered="no" />
+            <range source_id="0" start_line="11" end_line="11" start_column="1" end_column="76" covered="no" />
+            <range source_id="0" start_line="13" end_line="13" start_column="1" end_column="35" covered="no" />
+            <range source_id="0" start_line="15" end_line="15" start_column="1" end_column="63" covered="no" />
+            <range source_id="0" start_line="16" end_line="16" start_column="1" end_column="63" covered="no" />
+            <range source_id="0" start_line="19" end_line="19" start_column="1" end_column="57" covered="no" />
+            <range source_id="0" start_line="20" end_line="20" start_column="1" end_column="65" covered="no" />
+            <range source_id="0" start_line="21" end_line="21" start_column="1" end_column="65" covered="no" />
+            <range source_id="0" start_line="22" end_line="22" start_column="1" end_column="69" covered="no" />
+            <range source_id="0" start_line="23" end_line="23" start_column="1" end_column="63" covered="no" />
+            <range source_id="0" start_line="28" end_line="28" start_column="1" end_column="115" covered="no" />
+            <range source_id="0" start_line="29" end_line="29" start_column="1" end_column="124" covered="no" />
+            <range source_id="0" start_line="30" end_line="30" start_column="1" end_column="130" covered="no" />
+            <range source_id="0" start_line="31" end_line="48" start_column="1" end_column="4" covered="no" />
+            <range source_id="0" start_line="51" end_line="52" start_column="5" end_column="91" covered="no" />
+            <range source_id="0" start_line="57" end_line="66" start_column="1" end_column="4" covered="no" />
+            <range source_id="0" start_line="69" end_line="69" start_column="1" end_column="37" covered="no" />
+            <range source_id="0" start_line="75" end_line="75" start_column="1" end_column="44" covered="no" />
+            <range source_id="0" start_line="76" end_line="109" start_column="1" end_column="4" covered="no" />
+            <range source_id="0" start_line="111" end_line="111" start_column="1" end_column="27" covered="no" />
+            <range source_id="0" start_line="114" end_line="114" start_column="1" end_column="18" covered="no" />
+            <range source_id="0" start_line="115" end_line="118" start_column="1" end_column="4" covered="no" />
+            <range source_id="0" start_line="120" end_line="120" start_column="1" end_column="38" covered="no" />
+            <range source_id="0" start_line="121" end_line="121" start_column="1" end_column="2" covered="no" />
+            <range source_id="0" start_line="122" end_line="122" start_column="5" end_column="31" covered="no" />
+            <range source_id="0" start_line="123" end_line="123" start_column="1" end_column="2" covered="no" />
+            <range source_id="0" start_line="125" end_line="125" start_column="1" end_column="18" covered="no" />
+            <range source_id="0" start_line="126" end_line="126" start_column="1" end_column="33" covered="no" />
+            <range source_id="0" start_line="127" end_line="127" start_column="1" end_column="25" covered="no" />
+            <range source_id="0" start_line="128" end_line="128" start_column="1" end_column="24" covered="no" />
+            <range source_id="0" start_line="129" end_line="129" start_column="1" end_column="22" covered="no" />
+            <range source_id="0" start_line="133" end_line="133" start_column="8" end_column="46" covered="no" />
+            <range source_id="0" start_line="134" end_line="134" start_column="1" end_column="2" covered="no" />
+            <range source_id="0" start_line="135" end_line="135" start_column="5" end_column="86" covered="no" />
+            <range source_id="0" start_line="136" end_line="136" start_column="5" end_column="40" covered="no" />
+            <range source_id="0" start_line="137" end_line="137" start_column="1" end_column="2" covered="no" />
+            <range source_id="0" start_line="141" end_line="141" start_column="1" end_column="11" covered="no" />
+          </ranges>
+        </function>
+        <function id="9457" token="0x6000013" name="AuthService(EventManagementAPI.Repositories.IUserRepository, EventManagementAPI.Repositories.IRoleRepository, EventManagementAPI.Services.IJwtTokenService)" namespace="EventManagementAPI.Services" type_name="AuthService" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="6" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="20" end_line="20" start_column="5" end_column="118" covered="yes" />
+            <range source_id="1" start_line="21" end_line="21" start_column="5" end_column="6" covered="yes" />
+            <range source_id="1" start_line="22" end_line="22" start_column="9" end_column="42" covered="yes" />
+            <range source_id="1" start_line="23" end_line="23" start_column="9" end_column="42" covered="yes" />
+            <range source_id="1" start_line="24" end_line="24" start_column="9" end_column="38" covered="yes" />
+            <range source_id="1" start_line="25" end_line="25" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="9640" token="0x6000016" name="HashPassword(string)" namespace="EventManagementAPI.Services" type_name="AuthService" block_coverage="100.00" line_coverage="100.00" blocks_covered="8" blocks_not_covered="0" lines_covered="6" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="62" end_line="62" start_column="5" end_column="6" covered="yes" />
+            <range source_id="1" start_line="63" end_line="63" start_column="16" end_column="44" covered="yes" />
+            <range source_id="1" start_line="64" end_line="64" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="65" end_line="65" start_column="13" end_column="84" covered="yes" />
+            <range source_id="1" start_line="66" end_line="66" start_column="13" end_column="56" covered="yes" />
+            <range source_id="1" start_line="68" end_line="68" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="9716" token="0x6000017" name="VerifyPassword(string, string)" namespace="EventManagementAPI.Services" type_name="AuthService" block_coverage="100.00" line_coverage="100.00" blocks_covered="4" blocks_not_covered="0" lines_covered="4" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="71" end_line="71" start_column="5" end_column="6" covered="yes" />
+            <range source_id="1" start_line="72" end_line="72" start_column="9" end_column="50" covered="yes" />
+            <range source_id="1" start_line="73" end_line="73" start_column="9" end_column="36" covered="yes" />
+            <range source_id="1" start_line="74" end_line="74" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="9748" token="0x6000018" name="BookingService(EventManagementAPI.Repositories.IBookingRepository, EventManagementAPI.Repositories.IEventRepository)" namespace="EventManagementAPI.Services" type_name="BookingService" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="5" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="2" start_line="11" end_line="11" start_column="5" end_column="98" covered="yes" />
+            <range source_id="2" start_line="12" end_line="12" start_column="5" end_column="6" covered="yes" />
+            <range source_id="2" start_line="13" end_line="13" start_column="9" end_column="48" covered="yes" />
+            <range source_id="2" start_line="14" end_line="14" start_column="9" end_column="44" covered="yes" />
+            <range source_id="2" start_line="15" end_line="15" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="9931" token="0x600001e" name="JwtTokenService(Microsoft.Extensions.Configuration.IConfiguration)" namespace="EventManagementAPI.Services" type_name="JwtTokenService" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="4" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="3" start_line="18" end_line="18" start_column="5" end_column="57" covered="yes" />
+            <range source_id="3" start_line="19" end_line="19" start_column="5" end_column="6" covered="yes" />
+            <range source_id="3" start_line="20" end_line="20" start_column="9" end_column="40" covered="yes" />
+            <range source_id="3" start_line="21" end_line="21" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="9948" token="0x600001f" name="GenerateToken(EventManagementAPI.Models.User)" namespace="EventManagementAPI.Services" type_name="JwtTokenService" block_coverage="88.24" line_coverage="90.91" blocks_covered="30" blocks_not_covered="4" lines_covered="20" lines_partially_covered="2" lines_not_covered="0">
+          <ranges>
+            <range source_id="3" start_line="24" end_line="24" start_column="5" end_column="6" covered="yes" />
+            <range source_id="3" start_line="25" end_line="25" start_column="9" end_column="113" covered="yes" />
+            <range source_id="3" start_line="26" end_line="26" start_column="9" end_column="122" covered="partial" />
+            <range source_id="3" start_line="27" end_line="27" start_column="9" end_column="128" covered="partial" />
+            <range source_id="3" start_line="29" end_line="29" start_column="9" end_column="81" covered="yes" />
+            <range source_id="3" start_line="30" end_line="30" start_column="9" end_column="94" covered="yes" />
+            <range source_id="3" start_line="32" end_line="38" start_column="9" end_column="11" covered="yes" />
+            <range source_id="3" start_line="40" end_line="46" start_column="9" end_column="11" covered="yes" />
+            <range source_id="3" start_line="48" end_line="48" start_column="9" end_column="64" covered="yes" />
+            <range source_id="3" start_line="49" end_line="49" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="10263" token="0x6000020" name="BookingRepository(EventManagementAPI.Data.ApplicationDbContext)" namespace="EventManagementAPI.Repositories" type_name="BookingRepository" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="4">
+          <ranges>
+            <range source_id="4" start_line="11" end_line="11" start_column="5" end_column="59" covered="no" />
+            <range source_id="4" start_line="12" end_line="12" start_column="5" end_column="6" covered="no" />
+            <range source_id="4" start_line="13" end_line="13" start_column="9" end_column="28" covered="no" />
+            <range source_id="4" start_line="14" end_line="14" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="10515" token="0x6000024" name="EventRepository(EventManagementAPI.Data.ApplicationDbContext)" namespace="EventManagementAPI.Repositories" type_name="EventRepository" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="4">
+          <ranges>
+            <range source_id="5" start_line="11" end_line="11" start_column="5" end_column="57" covered="no" />
+            <range source_id="5" start_line="12" end_line="12" start_column="5" end_column="6" covered="no" />
+            <range source_id="5" start_line="13" end_line="13" start_column="9" end_column="28" covered="no" />
+            <range source_id="5" start_line="14" end_line="14" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="10751" token="0x6000036" name="RoleRepository(EventManagementAPI.Data.ApplicationDbContext)" namespace="EventManagementAPI.Repositories" type_name="RoleRepository" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="4">
+          <ranges>
+            <range source_id="6" start_line="11" end_line="11" start_column="5" end_column="56" covered="no" />
+            <range source_id="6" start_line="12" end_line="12" start_column="5" end_column="6" covered="no" />
+            <range source_id="6" start_line="13" end_line="13" start_column="9" end_column="28" covered="no" />
+            <range source_id="6" start_line="14" end_line="14" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="10988" token="0x600003a" name="UserRepository(EventManagementAPI.Data.ApplicationDbContext)" namespace="EventManagementAPI.Repositories" type_name="UserRepository" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="4">
+          <ranges>
+            <range source_id="7" start_line="11" end_line="11" start_column="5" end_column="56" covered="no" />
+            <range source_id="7" start_line="12" end_line="12" start_column="5" end_column="6" covered="no" />
+            <range source_id="7" start_line="13" end_line="13" start_column="9" end_column="28" covered="no" />
+            <range source_id="7" start_line="14" end_line="14" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="11490" token="0x600004c" name="Booking()" namespace="EventManagementAPI.Models" type_name="Booking" block_coverage="100.00" line_coverage="100.00" blocks_covered="3" blocks_not_covered="0" lines_covered="3" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="8" start_line="7" end_line="7" start_column="40" end_column="45" covered="yes" />
+            <range source_id="8" start_line="9" end_line="9" start_column="38" end_column="43" covered="yes" />
+            <range source_id="8" start_line="10" end_line="10" start_column="47" end_column="62" covered="yes" />
+          </ranges>
+        </function>
+        <function id="11604" token="0x6000056" name="FromBooking(EventManagementAPI.Models.Booking)" namespace="EventManagementAPI.Models" type_name="BookingResponse" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="10" lines_covered="0" lines_partially_covered="0" lines_not_covered="8">
+          <ranges>
+            <range source_id="9" start_line="10" end_line="10" start_column="5" end_column="6" covered="no" />
+            <range source_id="9" start_line="11" end_line="16" start_column="9" end_column="11" covered="no" />
+            <range source_id="9" start_line="17" end_line="17" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="11671" token="0x6000057" name="BookingResponse()" namespace="EventManagementAPI.Models" type_name="BookingResponse" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="1">
+          <ranges>
+            <range source_id="9" start_line="6" end_line="6" start_column="48" end_column="53" covered="no" />
+          </ranges>
+        </function>
+        <function id="11789" token="0x6000064" name="Event()" namespace="EventManagementAPI.Models" type_name="Event" block_coverage="100.00" line_coverage="100.00" blocks_covered="3" blocks_not_covered="0" lines_covered="4" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="10" start_line="6" end_line="6" start_column="41" end_column="46" covered="yes" />
+            <range source_id="10" start_line="7" end_line="7" start_column="47" end_column="52" covered="yes" />
+            <range source_id="10" start_line="9" end_line="9" start_column="44" end_column="49" covered="yes" />
+            <range source_id="10" start_line="10" end_line="10" start_column="58" end_column="77" covered="yes" />
+          </ranges>
+        </function>
+        <function id="11916" token="0x600006f" name="FromEvent(EventManagementAPI.Models.Event)" namespace="EventManagementAPI.Models" type_name="EventResponse" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="13" lines_covered="0" lines_partially_covered="0" lines_not_covered="10">
+          <ranges>
+            <range source_id="11" start_line="12" end_line="12" start_column="5" end_column="6" covered="no" />
+            <range source_id="11" start_line="13" end_line="20" start_column="9" end_column="11" covered="no" />
+            <range source_id="11" start_line="21" end_line="21" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="12004" token="0x6000070" name="EventResponse()" namespace="EventManagementAPI.Models" type_name="EventResponse" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="3">
+          <ranges>
+            <range source_id="11" start_line="6" end_line="6" start_column="41" end_column="46" covered="no" />
+            <range source_id="11" start_line="7" end_line="7" start_column="47" end_column="52" covered="no" />
+            <range source_id="11" start_line="9" end_line="9" start_column="44" end_column="49" covered="no" />
+          </ranges>
+        </function>
+        <function id="12068" token="0x6000075" name="LoginRequest()" namespace="EventManagementAPI.Models" type_name="LoginRequest" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="2" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="12" start_line="8" end_line="8" start_column="44" end_column="49" covered="yes" />
+            <range source_id="12" start_line="11" end_line="11" start_column="44" end_column="49" covered="yes" />
+          </ranges>
+        </function>
+        <function id="12125" token="0x600007a" name="LoginResponse()" namespace="EventManagementAPI.Models" type_name="LoginResponse" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="2">
+          <ranges>
+            <range source_id="13" start_line="5" end_line="5" start_column="41" end_column="46" covered="no" />
+            <range source_id="13" start_line="6" end_line="6" start_column="46" end_column="51" covered="no" />
+          </ranges>
+        </function>
+        <function id="12216" token="0x6000083" name="RegisterRequest()" namespace="EventManagementAPI.Models" type_name="RegisterRequest" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="4" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="14" start_line="8" end_line="8" start_column="44" end_column="49" covered="yes" />
+            <range source_id="14" start_line="12" end_line="12" start_column="41" end_column="46" covered="yes" />
+            <range source_id="14" start_line="16" end_line="16" start_column="44" end_column="49" covered="yes" />
+            <range source_id="14" start_line="18" end_line="18" start_column="44" end_column="50" covered="yes" />
+          </ranges>
+        </function>
+        <function id="12308" token="0x600008a" name="Role()" namespace="EventManagementAPI.Models" type_name="Role" block_coverage="100.00" line_coverage="100.00" blocks_covered="3" blocks_not_covered="0" lines_covered="2" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="15" start_line="6" end_line="6" start_column="40" end_column="45" covered="yes" />
+            <range source_id="15" start_line="7" end_line="7" start_column="52" end_column="68" covered="yes" />
+          </ranges>
+        </function>
+        <function id="12454" token="0x6000099" name="User()" namespace="EventManagementAPI.Models" type_name="User" block_coverage="100.00" line_coverage="100.00" blocks_covered="3" blocks_not_covered="0" lines_covered="5" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="16" start_line="8" end_line="8" start_column="44" end_column="49" covered="yes" />
+            <range source_id="16" start_line="9" end_line="9" start_column="41" end_column="46" covered="yes" />
+            <range source_id="16" start_line="12" end_line="12" start_column="48" end_column="53" covered="yes" />
+            <range source_id="16" start_line="15" end_line="15" start_column="38" end_column="43" covered="yes" />
+            <range source_id="16" start_line="16" end_line="16" start_column="58" end_column="77" covered="yes" />
+          </ranges>
+        </function>
+        <function id="12572" token="0x60000a2" name="FromUser(EventManagementAPI.Models.User)" namespace="EventManagementAPI.Models" type_name="UserResponse" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="16" lines_covered="0" lines_partially_covered="0" lines_not_covered="9">
+          <ranges>
+            <range source_id="17" start_line="11" end_line="11" start_column="5" end_column="6" covered="no" />
+            <range source_id="17" start_line="12" end_line="18" start_column="9" end_column="11" covered="no" />
+            <range source_id="17" start_line="19" end_line="19" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="12668" token="0x60000a3" name="UserResponse()" namespace="EventManagementAPI.Models" type_name="UserResponse" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="3">
+          <ranges>
+            <range source_id="17" start_line="6" end_line="6" start_column="44" end_column="49" covered="no" />
+            <range source_id="17" start_line="7" end_line="7" start_column="41" end_column="46" covered="no" />
+            <range source_id="17" start_line="8" end_line="8" start_column="44" end_column="49" covered="no" />
+          </ranges>
+        </function>
+        <function id="12698" token="0x60000a4" name="ApplicationDbContext(Microsoft.EntityFrameworkCore.DbContextOptions&lt;EventManagementAPI.Data.ApplicationDbContext&gt;)" namespace="EventManagementAPI.Data" type_name="ApplicationDbContext" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="7">
+          <ranges>
+            <range source_id="18" start_line="13" end_line="13" start_column="42" end_column="47" covered="no" />
+            <range source_id="18" start_line="14" end_line="14" start_column="42" end_column="47" covered="no" />
+            <range source_id="18" start_line="15" end_line="15" start_column="44" end_column="49" covered="no" />
+            <range source_id="18" start_line="16" end_line="16" start_column="48" end_column="53" covered="no" />
+            <range source_id="18" start_line="9" end_line="9" start_column="15" end_column="28" covered="no" />
+            <range source_id="18" start_line="10" end_line="10" start_column="9" end_column="10" covered="no" />
+            <range source_id="18" start_line="11" end_line="11" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="12808" token="0x60000ad" name="OnModelCreating(Microsoft.EntityFrameworkCore.ModelBuilder)" namespace="EventManagementAPI.Data" type_name="ApplicationDbContext" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="42" lines_covered="0" lines_partially_covered="0" lines_not_covered="60">
+          <ranges>
+            <range source_id="18" start_line="19" end_line="19" start_column="9" end_column="10" covered="no" />
+            <range source_id="18" start_line="20" end_line="20" start_column="13" end_column="48" covered="no" />
+            <range source_id="18" start_line="23" end_line="31" start_column="13" end_column="16" covered="no" />
+            <range source_id="18" start_line="34" end_line="39" start_column="13" end_column="16" covered="no" />
+            <range source_id="18" start_line="42" end_line="48" start_column="13" end_column="16" covered="no" />
+            <range source_id="18" start_line="51" end_line="63" start_column="13" end_column="16" covered="no" />
+            <range source_id="18" start_line="66" end_line="69" start_column="13" end_column="15" covered="no" />
+            <range source_id="18" start_line="72" end_line="89" start_column="13" end_column="15" covered="no" />
+            <range source_id="18" start_line="90" end_line="90" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="13227" token="0x60000ae" name="AuthController(EventManagementAPI.Services.IAuthService)" namespace="EventManagementAPI.Controllers" type_name="AuthController" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="4">
+          <ranges>
+            <range source_id="19" start_line="14" end_line="14" start_column="5" end_column="52" covered="no" />
+            <range source_id="19" start_line="15" end_line="15" start_column="5" end_column="6" covered="no" />
+            <range source_id="19" start_line="16" end_line="16" start_column="9" end_column="36" covered="no" />
+            <range source_id="19" start_line="17" end_line="17" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="13395" token="0x60000b1" name="BookingController(EventManagementAPI.Services.IBookingService)" namespace="EventManagementAPI.Controllers" type_name="BookingController" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="4">
+          <ranges>
+            <range source_id="20" start_line="16" end_line="16" start_column="5" end_column="61" covered="no" />
+            <range source_id="20" start_line="17" end_line="17" start_column="5" end_column="6" covered="no" />
+            <range source_id="20" start_line="18" end_line="18" start_column="9" end_column="42" covered="no" />
+            <range source_id="20" start_line="19" end_line="19" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="13556" token="0x60000b4" name="EventsController(EventManagementAPI.Repositories.IEventRepository)" namespace="EventManagementAPI.Controllers" type_name="EventsController" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="4">
+          <ranges>
+            <range source_id="21" start_line="14" end_line="14" start_column="5" end_column="62" covered="no" />
+            <range source_id="21" start_line="15" end_line="15" start_column="5" end_column="6" covered="no" />
+            <range source_id="21" start_line="16" end_line="16" start_column="9" end_column="44" covered="no" />
+            <range source_id="21" start_line="17" end_line="17" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="13796" token="0x60000b8" name="GetPublic()" namespace="EventManagementAPI.Controllers" type_name="ValuesController" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="4" lines_covered="0" lines_partially_covered="0" lines_not_covered="3">
+          <ranges>
+            <range source_id="22" start_line="14" end_line="14" start_column="5" end_column="6" covered="no" />
+            <range source_id="22" start_line="15" end_line="15" start_column="9" end_column="66" covered="no" />
+            <range source_id="22" start_line="16" end_line="16" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="13832" token="0x60000b9" name="GetUser()" namespace="EventManagementAPI.Controllers" type_name="ValuesController" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="16" lines_covered="0" lines_partially_covered="0" lines_not_covered="4">
+          <ranges>
+            <range source_id="22" start_line="21" end_line="21" start_column="5" end_column="6" covered="no" />
+            <range source_id="22" start_line="22" end_line="22" start_column="9" end_column="76" covered="no" />
+            <range source_id="22" start_line="23" end_line="23" start_column="9" end_column="83" covered="no" />
+            <range source_id="22" start_line="24" end_line="24" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="13936" token="0x60000ba" name="GetAdmin()" namespace="EventManagementAPI.Controllers" type_name="ValuesController" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="4" lines_covered="0" lines_partially_covered="0" lines_not_covered="3">
+          <ranges>
+            <range source_id="22" start_line="29" end_line="29" start_column="5" end_column="6" covered="no" />
+            <range source_id="22" start_line="30" end_line="30" start_column="9" end_column="66" covered="no" />
+            <range source_id="22" start_line="31" end_line="31" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="14000" token="0x60000be" name="&lt;&lt;Main&gt;$&gt;b__0_0(Microsoft.AspNetCore.Authentication.AuthenticationOptions)" type_name="Program.&lt;&gt;c" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="3" lines_covered="0" lines_partially_covered="0" lines_not_covered="4">
+          <ranges>
+            <range source_id="0" start_line="32" end_line="32" start_column="1" end_column="2" covered="no" />
+            <range source_id="0" start_line="33" end_line="33" start_column="5" end_column="80" covered="no" />
+            <range source_id="0" start_line="34" end_line="34" start_column="5" end_column="77" covered="no" />
+            <range source_id="0" start_line="35" end_line="35" start_column="1" end_column="2" covered="no" />
+          </ranges>
+        </function>
+        <function id="14027" token="0x60000bf" name="&lt;&lt;Main&gt;$&gt;b__0_3(Microsoft.AspNetCore.Cors.Infrastructure.CorsOptions)" type_name="Program.&lt;&gt;c" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="5" lines_covered="0" lines_partially_covered="0" lines_not_covered="9">
+          <ranges>
+            <range source_id="0" start_line="58" end_line="58" start_column="1" end_column="2" covered="no" />
+            <range source_id="0" start_line="59" end_line="65" start_column="5" end_column="8" covered="no" />
+            <range source_id="0" start_line="66" end_line="66" start_column="1" end_column="2" covered="no" />
+          </ranges>
+        </function>
+        <function id="14073" token="0x60000c0" name="&lt;&lt;Main&gt;$&gt;b__0_6(Microsoft.AspNetCore.Cors.Infrastructure.CorsPolicyBuilder)" type_name="Program.&lt;&gt;c" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="5" lines_covered="0" lines_partially_covered="0" lines_not_covered="6">
+          <ranges>
+            <range source_id="0" start_line="60" end_line="60" start_column="5" end_column="6" covered="no" />
+            <range source_id="0" start_line="61" end_line="64" start_column="9" end_column="35" covered="no" />
+            <range source_id="0" start_line="65" end_line="65" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="14112" token="0x60000c1" name="&lt;&lt;Main&gt;$&gt;b__0_4(Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenOptions)" type_name="Program.&lt;&gt;c" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="23" lines_covered="0" lines_partially_covered="0" lines_not_covered="31">
+          <ranges>
+            <range source_id="0" start_line="77" end_line="77" start_column="1" end_column="2" covered="no" />
+            <range source_id="0" start_line="78" end_line="83" start_column="5" end_column="8" covered="no" />
+            <range source_id="0" start_line="85" end_line="93" start_column="5" end_column="8" covered="no" />
+            <range source_id="0" start_line="95" end_line="108" start_column="5" end_column="8" covered="no" />
+            <range source_id="0" start_line="109" end_line="109" start_column="1" end_column="2" covered="no" />
+          </ranges>
+        </function>
+        <function id="14329" token="0x60000c2" name="&lt;&lt;Main&gt;$&gt;b__0_5(Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIOptions)" type_name="Program.&lt;&gt;c" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="3">
+          <ranges>
+            <range source_id="0" start_line="116" end_line="116" start_column="1" end_column="2" covered="no" />
+            <range source_id="0" start_line="117" end_line="117" start_column="5" end_column="76" covered="no" />
+            <range source_id="0" start_line="118" end_line="118" start_column="1" end_column="2" covered="no" />
+          </ranges>
+        </function>
+        <function id="14360" token="0x60000c4" name="&lt;&lt;Main&gt;$&gt;b__1(Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions)" type_name="Program.&lt;&gt;c__DisplayClass0_0" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="13" lines_covered="0" lines_partially_covered="0" lines_not_covered="12">
+          <ranges>
+            <range source_id="0" start_line="37" end_line="37" start_column="1" end_column="2" covered="no" />
+            <range source_id="0" start_line="38" end_line="47" start_column="5" end_column="7" covered="no" />
+            <range source_id="0" start_line="48" end_line="48" start_column="1" end_column="2" covered="no" />
+          </ranges>
+        </function>
+        <function id="14472" token="0x60000c5" name="&lt;&lt;Main&gt;$&gt;b__2(Microsoft.EntityFrameworkCore.DbContextOptionsBuilder)" type_name="Program.&lt;&gt;c__DisplayClass0_0" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="4" lines_covered="0" lines_partially_covered="0" lines_not_covered="1">
+          <ranges>
+            <range source_id="0" start_line="52" end_line="52" start_column="5" end_column="89" covered="no" />
+          </ranges>
+        </function>
+        <function id="14512" token="0x60000c7" name="MoveNext()" namespace="EventManagementAPI.Services" type_name="AuthService.&lt;LoginAsync&gt;d__5" block_coverage="94.12" line_coverage="85.71" blocks_covered="16" blocks_not_covered="1" lines_covered="6" lines_partially_covered="1" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="52" end_line="52" start_column="5" end_column="6" covered="yes" />
+            <range source_id="1" start_line="53" end_line="53" start_column="9" end_column="83" covered="yes" />
+            <range source_id="1" start_line="54" end_line="54" start_column="9" end_column="82" covered="partial" />
+            <range source_id="1" start_line="55" end_line="55" start_column="13" end_column="70" covered="yes" />
+            <range source_id="1" start_line="57" end_line="57" start_column="9" end_column="55" covered="yes" />
+            <range source_id="1" start_line="58" end_line="58" start_column="9" end_column="56" covered="yes" />
+            <range source_id="1" start_line="59" end_line="59" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="14920" token="0x60000ca" name="MoveNext()" namespace="EventManagementAPI.Services" type_name="AuthService.&lt;RegisterAsync&gt;d__4" block_coverage="93.33" line_coverage="94.44" blocks_covered="28" blocks_not_covered="2" lines_covered="17" lines_partially_covered="0" lines_not_covered="1">
+          <ranges>
+            <range source_id="1" start_line="28" end_line="28" start_column="5" end_column="6" covered="yes" />
+            <range source_id="1" start_line="29" end_line="29" start_column="9" end_column="84" covered="yes" />
+            <range source_id="1" start_line="30" end_line="30" start_column="13" end_column="64" covered="yes" />
+            <range source_id="1" start_line="32" end_line="33" start_column="9" end_column="65" covered="yes" />
+            <range source_id="1" start_line="35" end_line="35" start_column="9" end_column="26" covered="yes" />
+            <range source_id="1" start_line="36" end_line="36" start_column="13" end_column="46" covered="no" />
+            <range source_id="1" start_line="38" end_line="38" start_column="9" end_column="59" covered="yes" />
+            <range source_id="1" start_line="39" end_line="45" start_column="9" end_column="11" covered="yes" />
+            <range source_id="1" start_line="47" end_line="47" start_column="9" end_column="53" covered="yes" />
+            <range source_id="1" start_line="48" end_line="48" start_column="9" end_column="55" covered="yes" />
+            <range source_id="1" start_line="49" end_line="49" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="15848" token="0x60000cd" name="MoveNext()" namespace="EventManagementAPI.Services" type_name="BookingService.&lt;BookEventAsync&gt;d__3" block_coverage="100.00" line_coverage="100.00" blocks_covered="23" blocks_not_covered="0" lines_covered="16" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="2" start_line="18" end_line="18" start_column="5" end_column="6" covered="yes" />
+            <range source_id="2" start_line="19" end_line="19" start_column="9" end_column="79" covered="yes" />
+            <range source_id="2" start_line="20" end_line="20" start_column="9" end_column="35" covered="yes" />
+            <range source_id="2" start_line="21" end_line="21" start_column="13" end_column="54" covered="yes" />
+            <range source_id="2" start_line="23" end_line="23" start_column="9" end_column="74" covered="yes" />
+            <range source_id="2" start_line="24" end_line="24" start_column="13" end_column="73" covered="yes" />
+            <range source_id="2" start_line="26" end_line="31" start_column="9" end_column="11" covered="yes" />
+            <range source_id="2" start_line="33" end_line="33" start_column="9" end_column="83" covered="yes" />
+            <range source_id="2" start_line="34" end_line="34" start_column="9" end_column="46" covered="yes" />
+            <range source_id="2" start_line="35" end_line="35" start_column="9" end_column="72" covered="yes" />
+            <range source_id="2" start_line="36" end_line="36" start_column="5" end_column="6" covered="yes" />
+          </ranges>
+        </function>
+        <function id="16584" token="0x60000d0" name="MoveNext()" namespace="EventManagementAPI.Services" type_name="BookingService.&lt;GetBookingsForUserAsync&gt;d__4" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="4" lines_covered="0" lines_partially_covered="0" lines_not_covered="3">
+          <ranges>
+            <range source_id="2" start_line="39" end_line="39" start_column="5" end_column="6" covered="no" />
+            <range source_id="2" start_line="40" end_line="40" start_column="9" end_column="74" covered="no" />
+            <range source_id="2" start_line="41" end_line="41" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="16852" token="0x60000d7" name="MoveNext()" namespace="EventManagementAPI.Repositories" type_name="BookingRepository.&lt;BookingExistsAsync&gt;d__3" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="23" lines_covered="0" lines_partially_covered="0" lines_not_covered="3">
+          <ranges>
+            <range source_id="4" start_line="24" end_line="24" start_column="5" end_column="6" covered="no" />
+            <range source_id="4" start_line="25" end_line="25" start_column="9" end_column="98" covered="no" />
+            <range source_id="4" start_line="26" end_line="26" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="17328" token="0x60000da" name="MoveNext()" namespace="EventManagementAPI.Repositories" type_name="BookingRepository.&lt;CreateBookingAsync&gt;d__2" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="7" lines_covered="0" lines_partially_covered="0" lines_not_covered="5">
+          <ranges>
+            <range source_id="4" start_line="17" end_line="17" start_column="5" end_column="6" covered="no" />
+            <range source_id="4" start_line="18" end_line="18" start_column="9" end_column="40" covered="no" />
+            <range source_id="4" start_line="19" end_line="19" start_column="9" end_column="43" covered="no" />
+            <range source_id="4" start_line="20" end_line="20" start_column="9" end_column="24" covered="no" />
+            <range source_id="4" start_line="21" end_line="21" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="17584" token="0x60000dd" name="MoveNext()" namespace="EventManagementAPI.Repositories" type_name="BookingRepository.&lt;GetBookingsByUserIdAsync&gt;d__4" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="23" lines_covered="0" lines_partially_covered="0" lines_not_covered="7">
+          <ranges>
+            <range source_id="4" start_line="29" end_line="29" start_column="5" end_column="6" covered="no" />
+            <range source_id="4" start_line="30" end_line="34" start_column="9" end_column="28" covered="no" />
+            <range source_id="4" start_line="35" end_line="35" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="18056" token="0x60000e1" name="MoveNext()" namespace="EventManagementAPI.Repositories" type_name="EventRepository.&lt;CreateEventAsync&gt;d__4" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="7" lines_covered="0" lines_partially_covered="0" lines_not_covered="5">
+          <ranges>
+            <range source_id="5" start_line="27" end_line="27" start_column="5" end_column="6" covered="no" />
+            <range source_id="5" start_line="28" end_line="28" start_column="9" end_column="34" covered="no" />
+            <range source_id="5" start_line="29" end_line="29" start_column="9" end_column="43" covered="no" />
+            <range source_id="5" start_line="30" end_line="30" start_column="9" end_column="20" covered="no" />
+            <range source_id="5" start_line="31" end_line="31" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="18312" token="0x60000e4" name="MoveNext()" namespace="EventManagementAPI.Repositories" type_name="EventRepository.&lt;GetAllEventsAsync&gt;d__2" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="6" lines_covered="0" lines_partially_covered="0" lines_not_covered="3">
+          <ranges>
+            <range source_id="5" start_line="17" end_line="17" start_column="5" end_column="6" covered="no" />
+            <range source_id="5" start_line="18" end_line="18" start_column="9" end_column="67" covered="no" />
+            <range source_id="5" start_line="19" end_line="19" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="18552" token="0x60000e7" name="MoveNext()" namespace="EventManagementAPI.Repositories" type_name="EventRepository.&lt;GetEventByIdAsync&gt;d__3" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="16" lines_covered="0" lines_partially_covered="0" lines_not_covered="3">
+          <ranges>
+            <range source_id="5" start_line="22" end_line="22" start_column="5" end_column="6" covered="no" />
+            <range source_id="5" start_line="23" end_line="23" start_column="9" end_column="90" covered="no" />
+            <range source_id="5" start_line="24" end_line="24" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="18968" token="0x60000ec" name="MoveNext()" namespace="EventManagementAPI.Repositories" type_name="RoleRepository.&lt;GetAllRolesAsync&gt;d__4" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="5" lines_covered="0" lines_partially_covered="0" lines_not_covered="3">
+          <ranges>
+            <range source_id="6" start_line="27" end_line="27" start_column="5" end_column="6" covered="no" />
+            <range source_id="6" start_line="28" end_line="28" start_column="9" end_column="51" covered="no" />
+            <range source_id="6" start_line="29" end_line="29" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="19204" token="0x60000ef" name="MoveNext()" namespace="EventManagementAPI.Repositories" type_name="RoleRepository.&lt;GetRoleByIdAsync&gt;d__3" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="15" lines_covered="0" lines_partially_covered="0" lines_not_covered="3">
+          <ranges>
+            <range source_id="6" start_line="22" end_line="22" start_column="5" end_column="6" covered="no" />
+            <range source_id="6" start_line="23" end_line="23" start_column="9" end_column="74" covered="no" />
+            <range source_id="6" start_line="24" end_line="24" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="19596" token="0x60000f2" name="MoveNext()" namespace="EventManagementAPI.Repositories" type_name="RoleRepository.&lt;GetRoleByNameAsync&gt;d__2" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="15" lines_covered="0" lines_partially_covered="0" lines_not_covered="3">
+          <ranges>
+            <range source_id="6" start_line="17" end_line="17" start_column="5" end_column="6" covered="no" />
+            <range source_id="6" start_line="18" end_line="18" start_column="9" end_column="78" covered="no" />
+            <range source_id="6" start_line="19" end_line="19" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="20036" token="0x60000fa" name="MoveNext()" namespace="EventManagementAPI.Repositories" type_name="UserRepository.&lt;CreateUserAsync&gt;d__4" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="7" lines_covered="0" lines_partially_covered="0" lines_not_covered="5">
+          <ranges>
+            <range source_id="7" start_line="27" end_line="27" start_column="5" end_column="6" covered="no" />
+            <range source_id="7" start_line="28" end_line="28" start_column="9" end_column="34" covered="no" />
+            <range source_id="7" start_line="29" end_line="29" start_column="9" end_column="43" covered="no" />
+            <range source_id="7" start_line="30" end_line="30" start_column="9" end_column="21" covered="no" />
+            <range source_id="7" start_line="31" end_line="31" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="20292" token="0x60000fd" name="MoveNext()" namespace="EventManagementAPI.Repositories" type_name="UserRepository.&lt;GetUserByIdAsync&gt;d__3" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="21" lines_covered="0" lines_partially_covered="0" lines_not_covered="3">
+          <ranges>
+            <range source_id="7" start_line="22" end_line="22" start_column="5" end_column="6" covered="no" />
+            <range source_id="7" start_line="23" end_line="23" start_column="9" end_column="95" covered="no" />
+            <range source_id="7" start_line="24" end_line="24" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="20748" token="0x6000100" name="MoveNext()" namespace="EventManagementAPI.Repositories" type_name="UserRepository.&lt;GetUserByUsernameAsync&gt;d__2" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="21" lines_covered="0" lines_partially_covered="0" lines_not_covered="3">
+          <ranges>
+            <range source_id="7" start_line="17" end_line="17" start_column="5" end_column="6" covered="no" />
+            <range source_id="7" start_line="18" end_line="18" start_column="9" end_column="107" covered="no" />
+            <range source_id="7" start_line="19" end_line="19" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="21204" token="0x6000103" name="MoveNext()" namespace="EventManagementAPI.Repositories" type_name="UserRepository.&lt;SaveChangesAsync&gt;d__6" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="4" lines_covered="0" lines_partially_covered="0" lines_not_covered="3">
+          <ranges>
+            <range source_id="7" start_line="39" end_line="39" start_column="5" end_column="6" covered="no" />
+            <range source_id="7" start_line="40" end_line="40" start_column="9" end_column="43" covered="no" />
+            <range source_id="7" start_line="41" end_line="41" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="21420" token="0x6000106" name="MoveNext()" namespace="EventManagementAPI.Repositories" type_name="UserRepository.&lt;UserExistsAsync&gt;d__5" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="23" lines_covered="0" lines_partially_covered="0" lines_not_covered="3">
+          <ranges>
+            <range source_id="7" start_line="34" end_line="34" start_column="5" end_column="6" covered="no" />
+            <range source_id="7" start_line="35" end_line="35" start_column="9" end_column="95" covered="no" />
+            <range source_id="7" start_line="36" end_line="36" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="21908" token="0x600010a" name="&lt;OnModelCreating&gt;b__17_0(Microsoft.EntityFrameworkCore.Metadata.Builders.EntityTypeBuilder&lt;EventManagementAPI.Models.User&gt;)" namespace="EventManagementAPI.Data" type_name="ApplicationDbContext.&lt;&gt;c" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="46" lines_covered="0" lines_partially_covered="0" lines_not_covered="8">
+          <ranges>
+            <range source_id="18" start_line="24" end_line="24" start_column="13" end_column="14" covered="no" />
+            <range source_id="18" start_line="25" end_line="25" start_column="17" end_column="42" covered="no" />
+            <range source_id="18" start_line="26" end_line="26" start_column="17" end_column="61" covered="no" />
+            <range source_id="18" start_line="27" end_line="27" start_column="17" end_column="58" covered="no" />
+            <range source_id="18" start_line="28" end_line="28" start_column="17" end_column="80" covered="no" />
+            <range source_id="18" start_line="29" end_line="29" start_column="17" end_column="78" covered="no" />
+            <range source_id="18" start_line="30" end_line="30" start_column="17" end_column="67" covered="no" />
+            <range source_id="18" start_line="31" end_line="31" start_column="13" end_column="14" covered="no" />
+          </ranges>
+        </function>
+        <function id="22368" token="0x600010b" name="&lt;OnModelCreating&gt;b__17_1(Microsoft.EntityFrameworkCore.Metadata.Builders.EntityTypeBuilder&lt;EventManagementAPI.Models.Role&gt;)" namespace="EventManagementAPI.Data" type_name="ApplicationDbContext.&lt;&gt;c" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="24" lines_covered="0" lines_partially_covered="0" lines_not_covered="5">
+          <ranges>
+            <range source_id="18" start_line="35" end_line="35" start_column="13" end_column="14" covered="no" />
+            <range source_id="18" start_line="36" end_line="36" start_column="17" end_column="42" covered="no" />
+            <range source_id="18" start_line="37" end_line="37" start_column="17" end_column="57" covered="no" />
+            <range source_id="18" start_line="38" end_line="38" start_column="17" end_column="76" covered="no" />
+            <range source_id="18" start_line="39" end_line="39" start_column="13" end_column="14" covered="no" />
+          </ranges>
+        </function>
+        <function id="22608" token="0x600010c" name="&lt;OnModelCreating&gt;b__17_2(Microsoft.EntityFrameworkCore.Metadata.Builders.EntityTypeBuilder&lt;EventManagementAPI.Models.Event&gt;)" namespace="EventManagementAPI.Data" type_name="ApplicationDbContext.&lt;&gt;c" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="33" lines_covered="0" lines_partially_covered="0" lines_not_covered="6">
+          <ranges>
+            <range source_id="18" start_line="43" end_line="43" start_column="13" end_column="14" covered="no" />
+            <range source_id="18" start_line="44" end_line="44" start_column="17" end_column="42" covered="no" />
+            <range source_id="18" start_line="45" end_line="45" start_column="17" end_column="78" covered="no" />
+            <range source_id="18" start_line="46" end_line="46" start_column="17" end_column="84" covered="no" />
+            <range source_id="18" start_line="47" end_line="47" start_column="17" end_column="81" covered="no" />
+            <range source_id="18" start_line="48" end_line="48" start_column="13" end_column="14" covered="no" />
+          </ranges>
+        </function>
+        <function id="22944" token="0x600010d" name="&lt;OnModelCreating&gt;b__17_3(Microsoft.EntityFrameworkCore.Metadata.Builders.EntityTypeBuilder&lt;EventManagementAPI.Models.Booking&gt;)" namespace="EventManagementAPI.Data" type_name="ApplicationDbContext.&lt;&gt;c" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="51" lines_covered="0" lines_partially_covered="0" lines_not_covered="11">
+          <ranges>
+            <range source_id="18" start_line="52" end_line="52" start_column="13" end_column="14" covered="no" />
+            <range source_id="18" start_line="53" end_line="53" start_column="17" end_column="42" covered="no" />
+            <range source_id="18" start_line="54" end_line="57" start_column="17" end_column="57" covered="no" />
+            <range source_id="18" start_line="59" end_line="62" start_column="17" end_column="57" covered="no" />
+            <range source_id="18" start_line="63" end_line="63" start_column="13" end_column="14" covered="no" />
+          </ranges>
+        </function>
+        <function id="23464" token="0x600010f" name="MoveNext()" namespace="EventManagementAPI.Controllers" type_name="AuthController.&lt;Login&gt;d__3" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="20" lines_covered="0" lines_partially_covered="0" lines_not_covered="8">
+          <ranges>
+            <range source_id="19" start_line="34" end_line="34" start_column="5" end_column="6" covered="no" />
+            <range source_id="19" start_line="35" end_line="35" start_column="9" end_column="33" covered="no" />
+            <range source_id="19" start_line="36" end_line="36" start_column="13" end_column="43" covered="no" />
+            <range source_id="19" start_line="38" end_line="38" start_column="9" end_column="86" covered="no" />
+            <range source_id="19" start_line="39" end_line="39" start_column="9" end_column="22" covered="no" />
+            <range source_id="19" start_line="40" end_line="40" start_column="13" end_column="50" covered="no" />
+            <range source_id="19" start_line="42" end_line="42" start_column="9" end_column="93" covered="no" />
+            <range source_id="19" start_line="43" end_line="43" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="23988" token="0x6000112" name="MoveNext()" namespace="EventManagementAPI.Controllers" type_name="AuthController.&lt;Register&gt;d__2" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="17" lines_covered="0" lines_partially_covered="0" lines_not_covered="8">
+          <ranges>
+            <range source_id="19" start_line="21" end_line="21" start_column="5" end_column="6" covered="no" />
+            <range source_id="19" start_line="22" end_line="22" start_column="9" end_column="33" covered="no" />
+            <range source_id="19" start_line="23" end_line="23" start_column="13" end_column="43" covered="no" />
+            <range source_id="19" start_line="25" end_line="25" start_column="9" end_column="76" covered="no" />
+            <range source_id="19" start_line="26" end_line="26" start_column="9" end_column="22" covered="no" />
+            <range source_id="19" start_line="27" end_line="27" start_column="13" end_column="48" covered="no" />
+            <range source_id="19" start_line="29" end_line="29" start_column="9" end_column="36" covered="no" />
+            <range source_id="19" start_line="30" end_line="30" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="24424" token="0x6000115" name="MoveNext()" namespace="EventManagementAPI.Controllers" type_name="BookingController.&lt;CreateBooking&gt;d__2" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="29" lines_covered="0" lines_partially_covered="0" lines_not_covered="12">
+          <ranges>
+            <range source_id="20" start_line="23" end_line="23" start_column="5" end_column="6" covered="no" />
+            <range source_id="20" start_line="24" end_line="24" start_column="9" end_column="33" covered="no" />
+            <range source_id="20" start_line="25" end_line="25" start_column="13" end_column="43" covered="no" />
+            <range source_id="20" start_line="27" end_line="27" start_column="9" end_column="76" covered="no" />
+            <range source_id="20" start_line="28" end_line="28" start_column="9" end_column="56" covered="no" />
+            <range source_id="20" start_line="29" end_line="29" start_column="13" end_column="74" covered="no" />
+            <range source_id="20" start_line="31" end_line="31" start_column="9" end_column="105" covered="no" />
+            <range source_id="20" start_line="32" end_line="32" start_column="9" end_column="22" covered="no" />
+            <range source_id="20" start_line="33" end_line="33" start_column="13" end_column="48" covered="no" />
+            <range source_id="20" start_line="35" end_line="35" start_column="9" end_column="62" covered="no" />
+            <range source_id="20" start_line="36" end_line="36" start_column="9" end_column="76" covered="no" />
+            <range source_id="20" start_line="37" end_line="37" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="25048" token="0x6000118" name="MoveNext()" namespace="EventManagementAPI.Controllers" type_name="BookingController.&lt;GetUserBookings&gt;d__3" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="20" lines_covered="0" lines_partially_covered="0" lines_not_covered="8">
+          <ranges>
+            <range source_id="20" start_line="41" end_line="41" start_column="5" end_column="6" covered="no" />
+            <range source_id="20" start_line="42" end_line="42" start_column="9" end_column="76" covered="no" />
+            <range source_id="20" start_line="43" end_line="43" start_column="9" end_column="56" covered="no" />
+            <range source_id="20" start_line="44" end_line="44" start_column="13" end_column="74" covered="no" />
+            <range source_id="20" start_line="46" end_line="46" start_column="9" end_column="78" covered="no" />
+            <range source_id="20" start_line="47" end_line="47" start_column="9" end_column="69" covered="no" />
+            <range source_id="20" start_line="48" end_line="48" start_column="9" end_column="29" covered="no" />
+            <range source_id="20" start_line="49" end_line="49" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="25500" token="0x600011b" name="MoveNext()" namespace="EventManagementAPI.Controllers" type_name="EventsController.&lt;CreateEvent&gt;d__4" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="24" lines_covered="0" lines_partially_covered="0" lines_not_covered="13">
+          <ranges>
+            <range source_id="21" start_line="39" end_line="39" start_column="5" end_column="6" covered="no" />
+            <range source_id="21" start_line="40" end_line="40" start_column="9" end_column="33" covered="no" />
+            <range source_id="21" start_line="41" end_line="41" start_column="13" end_column="43" covered="no" />
+            <range source_id="21" start_line="43" end_line="49" start_column="9" end_column="11" covered="no" />
+            <range source_id="21" start_line="51" end_line="51" start_column="9" end_column="73" covered="no" />
+            <range source_id="21" start_line="52" end_line="52" start_column="9" end_column="119" covered="no" />
+            <range source_id="21" start_line="53" end_line="53" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="25964" token="0x600011e" name="MoveNext()" namespace="EventManagementAPI.Controllers" type_name="EventsController.&lt;GetEvent&gt;d__3" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="11" lines_covered="0" lines_partially_covered="0" lines_not_covered="6">
+          <ranges>
+            <range source_id="21" start_line="28" end_line="28" start_column="5" end_column="6" covered="no" />
+            <range source_id="21" start_line="29" end_line="29" start_column="9" end_column="64" covered="no" />
+            <range source_id="21" start_line="30" end_line="30" start_column="9" end_column="25" covered="no" />
+            <range source_id="21" start_line="31" end_line="31" start_column="13" end_column="67" covered="no" />
+            <range source_id="21" start_line="33" end_line="33" start_column="9" end_column="49" covered="no" />
+            <range source_id="21" start_line="34" end_line="34" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+        <function id="26284" token="0x6000121" name="MoveNext()" namespace="EventManagementAPI.Controllers" type_name="EventsController.&lt;GetEvents&gt;d__2" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="10" lines_covered="0" lines_partially_covered="0" lines_not_covered="4">
+          <ranges>
+            <range source_id="21" start_line="21" end_line="21" start_column="5" end_column="6" covered="no" />
+            <range source_id="21" start_line="22" end_line="22" start_column="9" end_column="65" covered="no" />
+            <range source_id="21" start_line="23" end_line="23" start_column="9" end_column="59" covered="no" />
+            <range source_id="21" start_line="24" end_line="24" start_column="5" end_column="6" covered="no" />
+          </ranges>
+        </function>
+      </functions>
+      <source_files>
+        <source_file id="0" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Program.cs" checksum_type="SHA256" checksum="8D04E437C7C7D9677895CE76A70CD9085C11DBCE98116B8C97A9AB4EA58FF116" />
+        <source_file id="1" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Services\AuthService.cs" checksum_type="SHA256" checksum="89539BC9EBF1CF4ABC9B9672FD47F7C7078097988A33942D63D02C5F559E87CB" />
+        <source_file id="2" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Services\BookingService.cs" checksum_type="SHA256" checksum="7F2ED8C0AB32DF2F70420EFAFAB8A8F75568A951F6EF487FF1CA4A0BEF3B27F5" />
+        <source_file id="3" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Services\JwtTokenService.cs" checksum_type="SHA256" checksum="BA99952AE2C7EEB6D9FBA2212CCF2E19BE9F349ACE7F55F83EB9C01E3B98F9A8" />
+        <source_file id="4" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Repositories\BookingRepository.cs" checksum_type="SHA256" checksum="3AA0F6B2E230327B974D66B04761D75EB6E827F46D17C3440E667ED4FE9D5DCE" />
+        <source_file id="5" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Repositories\EventRepository.cs" checksum_type="SHA256" checksum="4D5BAB97F925834B32F70C3BFFE0535BD008EF338E61602290D4C80AB6919A09" />
+        <source_file id="6" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Repositories\RoleRepository.cs" checksum_type="SHA256" checksum="33262311407E58B49C65533AEF3970FB1ECBABCC9B8FB6FE91B95BCBC51F020E" />
+        <source_file id="7" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Repositories\UserRepository.cs" checksum_type="SHA256" checksum="9F90EBDB8E141EA26010C3A9F82B067334D0A2EFD5F329FF226E71807BC29E79" />
+        <source_file id="8" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Models\Booking.cs" checksum_type="SHA256" checksum="1345EA766C41F6C4368FB8010006CCDF31C42CD9F9D843BF1319F7D8DDC96611" />
+        <source_file id="9" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Models\BookingResponse.cs" checksum_type="SHA256" checksum="D404C01264444CA858474035D762FDD054C29489A165C5AB0AFBF55946D9FB1F" />
+        <source_file id="10" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Models\Event.cs" checksum_type="SHA256" checksum="A399F82749045FE64A0281D241926FB194CB8C3FC970D7C5BC252A9557F5F37A" />
+        <source_file id="11" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Models\EventResponse.cs" checksum_type="SHA256" checksum="ED2375EA61520745CF33EEEC0D3E76CC9572BEE983ACAFBB5FF71791B367CB79" />
+        <source_file id="12" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Models\LoginRequest.cs" checksum_type="SHA256" checksum="4D1AA6D2C8F6C254E5FE9CDABFFDC0BBD025DD362CC98DE5A0C87B6D8DE14BBA" />
+        <source_file id="13" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Models\LoginResponse.cs" checksum_type="SHA256" checksum="94654B164DC8A09CC3225A2003ADA140474F93F2668F75E440CF63024101FF29" />
+        <source_file id="14" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Models\RegisterRequest.cs" checksum_type="SHA256" checksum="612A9C7DE84D14CF756815E44CC4F2816A0C6294122C04C1FC4672E017B79CC8" />
+        <source_file id="15" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Models\Role.cs" checksum_type="SHA256" checksum="2839C8BEE805FA7371F85FC13819D7074E3D541701CEF8893459B444B94A54F3" />
+        <source_file id="16" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Models\User.cs" checksum_type="SHA256" checksum="14653D2883993EC3E0F075BC2966A84557C64D384F4BBDF50E65B341116B3704" />
+        <source_file id="17" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Models\UserResponse.cs" checksum_type="SHA256" checksum="1E054CFC42477CB15D1B8703D01E4D3E7B342FA7F7BA086BCD5D113939F9B851" />
+        <source_file id="18" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Data\ApplicationDbContext.cs" checksum_type="SHA256" checksum="130E490B2E4846AB15A50A5AD2757D55CAD7326F19150459A006DB5F9C8C16D8" />
+        <source_file id="19" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Controllers\AuthController.cs" checksum_type="SHA256" checksum="C36A90342157C6D8B90729FF5AC833E3969981626DD28FC5F744612F2D6BAC1B" />
+        <source_file id="20" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Controllers\BookingController.cs" checksum_type="SHA256" checksum="182AAB4A358BBE4116998A5C2AF097F72391CF45AB2D2EFA08305046E149ECFE" />
+        <source_file id="21" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Controllers\EventsController.cs" checksum_type="SHA256" checksum="256AD980E603DFDE1CAEB33875264D16719B18EE1920EA6BD7EB49E6DF34C2D2" />
+        <source_file id="22" path="C:\D-Drive\2026\Event Management System\EventManagementAPI\Controllers\ValuesController.cs" checksum_type="SHA256" checksum="0AB81DE686A891D7D60E702D99791A8A7864E5D9E350C6848E443775206C057D" />
+      </source_files>
+      <skipped_functions>
+        <skipped_function id="11388" original_id="11388" token="0x6000040" name="get_Id()" type_name="Booking" reason="attribute_excluded" />
+        <skipped_function id="11396" original_id="11396" token="0x6000041" name="set_Id(int)" type_name="Booking" reason="attribute_excluded" />
+        <skipped_function id="11405" original_id="11405" token="0x6000042" name="get_EventId()" type_name="Booking" reason="attribute_excluded" />
+        <skipped_function id="11413" original_id="11413" token="0x6000043" name="set_EventId(int)" type_name="Booking" reason="attribute_excluded" />
+        <skipped_function id="11422" original_id="11422" token="0x6000044" name="get_Event()" type_name="Booking" reason="attribute_excluded" />
+        <skipped_function id="11430" original_id="11430" token="0x6000045" name="set_Event(EventManagementAPI.Models.Event)" type_name="Booking" reason="attribute_excluded" />
+        <skipped_function id="11439" original_id="11439" token="0x6000046" name="get_UserId()" type_name="Booking" reason="attribute_excluded" />
+        <skipped_function id="11447" original_id="11447" token="0x6000047" name="set_UserId(int)" type_name="Booking" reason="attribute_excluded" />
+        <skipped_function id="11456" original_id="11456" token="0x6000048" name="get_User()" type_name="Booking" reason="attribute_excluded" />
+        <skipped_function id="11464" original_id="11464" token="0x6000049" name="set_User(EventManagementAPI.Models.User)" type_name="Booking" reason="attribute_excluded" />
+        <skipped_function id="11473" original_id="11473" token="0x600004a" name="get_CreatedAt()" type_name="Booking" reason="attribute_excluded" />
+        <skipped_function id="11481" original_id="11481" token="0x600004b" name="set_CreatedAt(System.DateTime)" type_name="Booking" reason="attribute_excluded" />
+        <skipped_function id="11524" original_id="11524" token="0x600004d" name="get_EventId()" type_name="BookingRequest" reason="attribute_excluded" />
+        <skipped_function id="11532" original_id="11532" token="0x600004e" name="set_EventId(int)" type_name="BookingRequest" reason="attribute_excluded" />
+        <skipped_function id="11550" original_id="11550" token="0x6000050" name="get_Id()" type_name="BookingResponse" reason="attribute_excluded" />
+        <skipped_function id="11558" original_id="11558" token="0x6000051" name="set_Id(int)" type_name="BookingResponse" reason="attribute_excluded" />
+        <skipped_function id="11567" original_id="11567" token="0x6000052" name="get_Event()" type_name="BookingResponse" reason="attribute_excluded" />
+        <skipped_function id="11575" original_id="11575" token="0x6000053" name="set_Event(EventManagementAPI.Models.EventResponse)" type_name="BookingResponse" reason="attribute_excluded" />
+        <skipped_function id="11584" original_id="11584" token="0x6000054" name="get_CreatedAt()" type_name="BookingResponse" reason="attribute_excluded" />
+        <skipped_function id="11592" original_id="11592" token="0x6000055" name="set_CreatedAt(System.DateTime)" type_name="BookingResponse" reason="attribute_excluded" />
+        <skipped_function id="11687" original_id="11687" token="0x6000058" name="get_Id()" type_name="Event" reason="attribute_excluded" />
+        <skipped_function id="11695" original_id="11695" token="0x6000059" name="set_Id(int)" type_name="Event" reason="attribute_excluded" />
+        <skipped_function id="11704" original_id="11704" token="0x600005a" name="get_Title()" type_name="Event" reason="attribute_excluded" />
+        <skipped_function id="11712" original_id="11712" token="0x600005b" name="set_Title(string)" type_name="Event" reason="attribute_excluded" />
+        <skipped_function id="11721" original_id="11721" token="0x600005c" name="get_Description()" type_name="Event" reason="attribute_excluded" />
+        <skipped_function id="11729" original_id="11729" token="0x600005d" name="set_Description(string)" type_name="Event" reason="attribute_excluded" />
+        <skipped_function id="11738" original_id="11738" token="0x600005e" name="get_StartDate()" type_name="Event" reason="attribute_excluded" />
+        <skipped_function id="11746" original_id="11746" token="0x600005f" name="set_StartDate(System.DateTime)" type_name="Event" reason="attribute_excluded" />
+        <skipped_function id="11755" original_id="11755" token="0x6000060" name="get_Location()" type_name="Event" reason="attribute_excluded" />
+        <skipped_function id="11763" original_id="11763" token="0x6000061" name="set_Location(string)" type_name="Event" reason="attribute_excluded" />
+        <skipped_function id="11772" original_id="11772" token="0x6000062" name="get_Bookings()" type_name="Event" reason="attribute_excluded" />
+        <skipped_function id="11780" original_id="11780" token="0x6000063" name="set_Bookings(System.Collections.Generic.ICollection&lt;EventManagementAPI.Models.Booking&gt;)" type_name="Event" reason="attribute_excluded" />
+        <skipped_function id="11830" original_id="11830" token="0x6000065" name="get_Id()" type_name="EventResponse" reason="attribute_excluded" />
+        <skipped_function id="11838" original_id="11838" token="0x6000066" name="set_Id(int)" type_name="EventResponse" reason="attribute_excluded" />
+        <skipped_function id="11847" original_id="11847" token="0x6000067" name="get_Title()" type_name="EventResponse" reason="attribute_excluded" />
+        <skipped_function id="11855" original_id="11855" token="0x6000068" name="set_Title(string)" type_name="EventResponse" reason="attribute_excluded" />
+        <skipped_function id="11864" original_id="11864" token="0x6000069" name="get_Description()" type_name="EventResponse" reason="attribute_excluded" />
+        <skipped_function id="11872" original_id="11872" token="0x600006a" name="set_Description(string)" type_name="EventResponse" reason="attribute_excluded" />
+        <skipped_function id="11881" original_id="11881" token="0x600006b" name="get_StartDate()" type_name="EventResponse" reason="attribute_excluded" />
+        <skipped_function id="11889" original_id="11889" token="0x600006c" name="set_StartDate(System.DateTime)" type_name="EventResponse" reason="attribute_excluded" />
+        <skipped_function id="11898" original_id="11898" token="0x600006d" name="get_Location()" type_name="EventResponse" reason="attribute_excluded" />
+        <skipped_function id="11906" original_id="11906" token="0x600006e" name="set_Location(string)" type_name="EventResponse" reason="attribute_excluded" />
+        <skipped_function id="12034" original_id="12034" token="0x6000071" name="get_Username()" type_name="LoginRequest" reason="attribute_excluded" />
+        <skipped_function id="12042" original_id="12042" token="0x6000072" name="set_Username(string)" type_name="LoginRequest" reason="attribute_excluded" />
+        <skipped_function id="12051" original_id="12051" token="0x6000073" name="get_Password()" type_name="LoginRequest" reason="attribute_excluded" />
+        <skipped_function id="12059" original_id="12059" token="0x6000074" name="set_Password(string)" type_name="LoginRequest" reason="attribute_excluded" />
+        <skipped_function id="12091" original_id="12091" token="0x6000076" name="get_Token()" type_name="LoginResponse" reason="attribute_excluded" />
+        <skipped_function id="12099" original_id="12099" token="0x6000077" name="set_Token(string)" type_name="LoginResponse" reason="attribute_excluded" />
+        <skipped_function id="12108" original_id="12108" token="0x6000078" name="get_User()" type_name="LoginResponse" reason="attribute_excluded" />
+        <skipped_function id="12116" original_id="12116" token="0x6000079" name="set_User(EventManagementAPI.Models.UserResponse)" type_name="LoginResponse" reason="attribute_excluded" />
+        <skipped_function id="12148" original_id="12148" token="0x600007b" name="get_Username()" type_name="RegisterRequest" reason="attribute_excluded" />
+        <skipped_function id="12156" original_id="12156" token="0x600007c" name="set_Username(string)" type_name="RegisterRequest" reason="attribute_excluded" />
+        <skipped_function id="12165" original_id="12165" token="0x600007d" name="get_Email()" type_name="RegisterRequest" reason="attribute_excluded" />
+        <skipped_function id="12173" original_id="12173" token="0x600007e" name="set_Email(string)" type_name="RegisterRequest" reason="attribute_excluded" />
+        <skipped_function id="12182" original_id="12182" token="0x600007f" name="get_Password()" type_name="RegisterRequest" reason="attribute_excluded" />
+        <skipped_function id="12190" original_id="12190" token="0x6000080" name="set_Password(string)" type_name="RegisterRequest" reason="attribute_excluded" />
+        <skipped_function id="12199" original_id="12199" token="0x6000081" name="get_RoleName()" type_name="RegisterRequest" reason="attribute_excluded" />
+        <skipped_function id="12207" original_id="12207" token="0x6000082" name="set_RoleName(string)" type_name="RegisterRequest" reason="attribute_excluded" />
+        <skipped_function id="12257" original_id="12257" token="0x6000084" name="get_Id()" type_name="Role" reason="attribute_excluded" />
+        <skipped_function id="12265" original_id="12265" token="0x6000085" name="set_Id(int)" type_name="Role" reason="attribute_excluded" />
+        <skipped_function id="12274" original_id="12274" token="0x6000086" name="get_Name()" type_name="Role" reason="attribute_excluded" />
+        <skipped_function id="12282" original_id="12282" token="0x6000087" name="set_Name(string)" type_name="Role" reason="attribute_excluded" />
+        <skipped_function id="12291" original_id="12291" token="0x6000088" name="get_Users()" type_name="Role" reason="attribute_excluded" />
+        <skipped_function id="12299" original_id="12299" token="0x6000089" name="set_Users(System.Collections.Generic.ICollection&lt;EventManagementAPI.Models.User&gt;)" type_name="Role" reason="attribute_excluded" />
+        <skipped_function id="12335" original_id="12335" token="0x600008b" name="get_Id()" type_name="User" reason="attribute_excluded" />
+        <skipped_function id="12343" original_id="12343" token="0x600008c" name="set_Id(int)" type_name="User" reason="attribute_excluded" />
+        <skipped_function id="12352" original_id="12352" token="0x600008d" name="get_Username()" type_name="User" reason="attribute_excluded" />
+        <skipped_function id="12360" original_id="12360" token="0x600008e" name="set_Username(string)" type_name="User" reason="attribute_excluded" />
+        <skipped_function id="12369" original_id="12369" token="0x600008f" name="get_Email()" type_name="User" reason="attribute_excluded" />
+        <skipped_function id="12377" original_id="12377" token="0x6000090" name="set_Email(string)" type_name="User" reason="attribute_excluded" />
+        <skipped_function id="12386" original_id="12386" token="0x6000091" name="get_PasswordHash()" type_name="User" reason="attribute_excluded" />
+        <skipped_function id="12394" original_id="12394" token="0x6000092" name="set_PasswordHash(string)" type_name="User" reason="attribute_excluded" />
+        <skipped_function id="12403" original_id="12403" token="0x6000093" name="get_RoleId()" type_name="User" reason="attribute_excluded" />
+        <skipped_function id="12411" original_id="12411" token="0x6000094" name="set_RoleId(int)" type_name="User" reason="attribute_excluded" />
+        <skipped_function id="12420" original_id="12420" token="0x6000095" name="get_Role()" type_name="User" reason="attribute_excluded" />
+        <skipped_function id="12428" original_id="12428" token="0x6000096" name="set_Role(EventManagementAPI.Models.Role)" type_name="User" reason="attribute_excluded" />
+        <skipped_function id="12437" original_id="12437" token="0x6000097" name="get_Bookings()" type_name="User" reason="attribute_excluded" />
+        <skipped_function id="12445" original_id="12445" token="0x6000098" name="set_Bookings(System.Collections.Generic.ICollection&lt;EventManagementAPI.Models.Booking&gt;)" type_name="User" reason="attribute_excluded" />
+        <skipped_function id="12502" original_id="12502" token="0x600009a" name="get_Id()" type_name="UserResponse" reason="attribute_excluded" />
+        <skipped_function id="12510" original_id="12510" token="0x600009b" name="set_Id(int)" type_name="UserResponse" reason="attribute_excluded" />
+        <skipped_function id="12519" original_id="12519" token="0x600009c" name="get_Username()" type_name="UserResponse" reason="attribute_excluded" />
+        <skipped_function id="12527" original_id="12527" token="0x600009d" name="set_Username(string)" type_name="UserResponse" reason="attribute_excluded" />
+        <skipped_function id="12536" original_id="12536" token="0x600009e" name="get_Email()" type_name="UserResponse" reason="attribute_excluded" />
+        <skipped_function id="12544" original_id="12544" token="0x600009f" name="set_Email(string)" type_name="UserResponse" reason="attribute_excluded" />
+        <skipped_function id="12553" original_id="12553" token="0x60000a0" name="get_RoleName()" type_name="UserResponse" reason="attribute_excluded" />
+        <skipped_function id="12561" original_id="12561" token="0x60000a1" name="set_RoleName(string)" type_name="UserResponse" reason="attribute_excluded" />
+        <skipped_function id="12737" original_id="12737" token="0x60000a5" name="get_Users()" type_name="ApplicationDbContext" reason="attribute_excluded" />
+        <skipped_function id="12745" original_id="12745" token="0x60000a6" name="set_Users(Microsoft.EntityFrameworkCore.DbSet&lt;EventManagementAPI.Models.User&gt;)" type_name="ApplicationDbContext" reason="attribute_excluded" />
+        <skipped_function id="12754" original_id="12754" token="0x60000a7" name="get_Roles()" type_name="ApplicationDbContext" reason="attribute_excluded" />
+        <skipped_function id="12762" original_id="12762" token="0x60000a8" name="set_Roles(Microsoft.EntityFrameworkCore.DbSet&lt;EventManagementAPI.Models.Role&gt;)" type_name="ApplicationDbContext" reason="attribute_excluded" />
+        <skipped_function id="12771" original_id="12771" token="0x60000a9" name="get_Events()" type_name="ApplicationDbContext" reason="attribute_excluded" />
+        <skipped_function id="12779" original_id="12779" token="0x60000aa" name="set_Events(Microsoft.EntityFrameworkCore.DbSet&lt;EventManagementAPI.Models.Event&gt;)" type_name="ApplicationDbContext" reason="attribute_excluded" />
+        <skipped_function id="12788" original_id="12788" token="0x60000ab" name="get_Bookings()" type_name="ApplicationDbContext" reason="attribute_excluded" />
+        <skipped_function id="12796" original_id="12796" token="0x60000ac" name="set_Bookings(Microsoft.EntityFrameworkCore.DbSet&lt;EventManagementAPI.Models.Booking&gt;)" type_name="ApplicationDbContext" reason="attribute_excluded" />
+      </skipped_functions>
+    </module>
+  </modules>
+  <skipped_modules>
+    <skipped_module name="system.private.corelib.dll" path="system.private.corelib.dll" reason="no_symbols" />
+    <skipped_module name="dotnet.dll" path="dotnet.dll" reason="no_symbols" />
+    <skipped_module name="system.runtime.dll" path="system.runtime.dll" reason="no_symbols" />
+    <skipped_module name="system.console.dll" path="system.console.dll" reason="no_symbols" />
+    <skipped_module name="system.threading.dll" path="system.threading.dll" reason="no_symbols" />
+    <skipped_module name="system.text.encoding.extensions.dll" path="system.text.encoding.extensions.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.dotnet.cli.utils.dll" path="microsoft.dotnet.cli.utils.dll" reason="no_symbols" />
+    <skipped_module name="system.runtime.interopservices.dll" path="system.runtime.interopservices.dll" reason="no_symbols" />
+    <skipped_module name="system.diagnostics.process.dll" path="system.diagnostics.process.dll" reason="no_symbols" />
+    <skipped_module name="system.componentmodel.primitives.dll" path="system.componentmodel.primitives.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.win32.primitives.dll" path="microsoft.win32.primitives.dll" reason="no_symbols" />
+    <skipped_module name="system.diagnostics.tracing.dll" path="system.diagnostics.tracing.dll" reason="no_symbols" />
+    <skipped_module name="system.text.encoding.codepages.dll" path="system.text.encoding.codepages.dll" reason="no_symbols" />
+    <skipped_module name="system.collections.dll" path="system.collections.dll" reason="no_symbols" />
+    <skipped_module name="system.commandline.dll" path="system.commandline.dll" reason="no_symbols" />
+    <skipped_module name="system.linq.dll" path="system.linq.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.dotnet.configurer.dll" path="microsoft.dotnet.configurer.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.dotnet.internalabstractions.dll" path="microsoft.dotnet.internalabstractions.dll" reason="no_symbols" />
+    <skipped_module name="netstandard.dll" path="netstandard.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.templateengine.cli.dll" path="microsoft.templateengine.cli.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.templateengine.edge.dll" path="microsoft.templateengine.edge.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.templateengine.abstractions.dll" path="microsoft.templateengine.abstractions.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.extensions.logging.abstractions.dll" path="microsoft.extensions.logging.abstractions.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.templatesearch.common.dll" path="microsoft.templatesearch.common.dll" reason="no_symbols" />
+    <skipped_module name="nuget.commandline.xplat.dll" path="nuget.commandline.xplat.dll" reason="no_symbols" />
+    <skipped_module name="nuget.common.dll" path="nuget.common.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.applicationinsights.dll" path="microsoft.applicationinsights.dll" reason="no_symbols" />
+    <skipped_module name="system.private.uri.dll" path="system.private.uri.dll" reason="no_symbols" />
+    <skipped_module name="system.security.cryptography.dll" path="system.security.cryptography.dll" reason="no_symbols" />
+    <skipped_module name="system.memory.dll" path="system.memory.dll" reason="no_symbols" />
+    <skipped_module name="system.collections.concurrent.dll" path="system.collections.concurrent.dll" reason="no_symbols" />
+    <skipped_module name="system.diagnostics.diagnosticsource.dll" path="system.diagnostics.diagnosticsource.dll" reason="no_symbols" />
+    <skipped_module name="system.net.http.dll" path="system.net.http.dll" reason="no_symbols" />
+    <skipped_module name="system.io.memorymappedfiles.dll" path="system.io.memorymappedfiles.dll" reason="no_symbols" />
+    <skipped_module name="system.net.primitives.dll" path="system.net.primitives.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.build.framework.dll" path="microsoft.build.framework.dll" reason="no_symbols" />
+    <skipped_module name="system.net.security.dll" path="system.net.security.dll" reason="no_symbols" />
+    <skipped_module name="system.xml.xdocument.dll" path="system.xml.xdocument.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.dotnet.templatelocator.dll" path="microsoft.dotnet.templatelocator.dll" reason="no_symbols" />
+    <skipped_module name="system.private.xml.linq.dll" path="system.private.xml.linq.dll" reason="no_symbols" />
+    <skipped_module name="system.net.requests.dll" path="system.net.requests.dll" reason="no_symbols" />
+    <skipped_module name="msbuild.dll" path="msbuild.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.deployment.dotnet.releases.dll" path="microsoft.deployment.dotnet.releases.dll" reason="no_symbols" />
+    <skipped_module name="system.threading.thread.dll" path="system.threading.thread.dll" reason="no_symbols" />
+    <skipped_module name="system.net.networkinformation.dll" path="system.net.networkinformation.dll" reason="no_symbols" />
+    <skipped_module name="system.xml.readerwriter.dll" path="system.xml.readerwriter.dll" reason="no_symbols" />
+    <skipped_module name="system.text.json.dll" path="system.text.json.dll" reason="no_symbols" />
+    <skipped_module name="system.private.xml.dll" path="system.private.xml.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.build.dll" path="microsoft.build.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.win32.registry.dll" path="microsoft.win32.registry.dll" reason="no_symbols" />
+    <skipped_module name="system.runtime.intrinsics.dll" path="system.runtime.intrinsics.dll" reason="no_symbols" />
+    <skipped_module name="system.text.regularexpressions.dll" path="system.text.regularexpressions.dll" reason="no_symbols" />
+    <skipped_module name="system.net.nameresolution.dll" path="system.net.nameresolution.dll" reason="no_symbols" />
+    <skipped_module name="system.io.compression.dll" path="system.io.compression.dll" reason="no_symbols" />
+    <skipped_module name="system.runtime.loader.dll" path="system.runtime.loader.dll" reason="no_symbols" />
+    <skipped_module name="system.collections.immutable.dll" path="system.collections.immutable.dll" reason="no_symbols" />
+    <skipped_module name="nuget.protocol.dll" path="nuget.protocol.dll" reason="no_symbols" />
+    <skipped_module name="nuget.configuration.dll" path="nuget.configuration.dll" reason="no_symbols" />
+    <skipped_module name="system.diagnostics.fileversioninfo.dll" path="system.diagnostics.fileversioninfo.dll" reason="no_symbols" />
+    <skipped_module name="nuget.credentials.dll" path="nuget.credentials.dll" reason="no_symbols" />
+    <skipped_module name="system.serviceprocess.servicecontroller.dll" path="system.serviceprocess.servicecontroller.dll" reason="no_symbols" />
+    <skipped_module name="system.security.principal.windows.dll" path="system.security.principal.windows.dll" reason="no_symbols" />
+    <skipped_module name="system.security.claims.dll" path="system.security.claims.dll" reason="no_symbols" />
+    <skipped_module name="system.threading.tasks.dataflow.dll" path="system.threading.tasks.dataflow.dll" reason="no_symbols" />
+    <skipped_module name="system.threading.threadpool.dll" path="system.threading.threadpool.dll" reason="no_symbols" />
+    <skipped_module name="system.net.sockets.dll" path="system.net.sockets.dll" reason="no_symbols" />
+    <skipped_module name="system.numerics.vectors.dll" path="system.numerics.vectors.dll" reason="no_symbols" />
+    <skipped_module name="system.threading.overlapped.dll" path="system.threading.overlapped.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.net.stringtools.dll" path="microsoft.net.stringtools.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.build.nugetsdkresolver.dll" path="microsoft.build.nugetsdkresolver.dll" reason="no_symbols" />
+    <skipped_module name="system.reflection.metadata.dll" path="system.reflection.metadata.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.net.sdk.workloadmsbuildsdkresolver.dll" path="microsoft.net.sdk.workloadmsbuildsdkresolver.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.net.sdk.workloadmanifestreader.dll" path="microsoft.net.sdk.workloadmanifestreader.dll" reason="no_symbols" />
+    <skipped_module name="nuget.frameworks.dll" path="nuget.frameworks.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.build.utilities.core.dll" path="microsoft.build.utilities.core.dll" reason="no_symbols" />
+    <skipped_module name="system.threading.tasks.parallel.dll" path="system.threading.tasks.parallel.dll" reason="no_symbols" />
+    <skipped_module name="system.collections.nongeneric.dll" path="system.collections.nongeneric.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.build.tasks.core.dll" path="microsoft.build.tasks.core.dll" reason="no_symbols" />
+    <skipped_module name="nuget.build.tasks.dll" path="nuget.build.tasks.dll" reason="no_symbols" />
+    <skipped_module name="nuget.commands.dll" path="nuget.commands.dll" reason="no_symbols" />
+    <skipped_module name="nuget.projectmodel.dll" path="nuget.projectmodel.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.net.build.tasks.dll" path="microsoft.net.build.tasks.dll" reason="no_symbols" />
+    <skipped_module name="nuget.packaging.dll" path="nuget.packaging.dll" reason="no_symbols" />
+    <skipped_module name="newtonsoft.json.dll" path="newtonsoft.json.dll" reason="no_symbols" />
+    <skipped_module name="system.linq.expressions.dll" path="system.linq.expressions.dll" reason="no_symbols" />
+    <skipped_module name="system.componentmodel.typeconverter.dll" path="system.componentmodel.typeconverter.dll" reason="no_symbols" />
+    <skipped_module name="system.objectmodel.dll" path="system.objectmodel.dll" reason="no_symbols" />
+    <skipped_module name="nuget.librarymodel.dll" path="nuget.librarymodel.dll" reason="no_symbols" />
+    <skipped_module name="nuget.versioning.dll" path="nuget.versioning.dll" reason="no_symbols" />
+    <skipped_module name="system.buffers.dll" path="system.buffers.dll" reason="no_symbols" />
+    <skipped_module name="nuget.dependencyresolver.core.dll" path="nuget.dependencyresolver.core.dll" reason="no_symbols" />
+    <skipped_module name="system.runtime.serialization.primitives.dll" path="system.runtime.serialization.primitives.dll" reason="no_symbols" />
+    <skipped_module name="system.runtime.numerics.dll" path="system.runtime.numerics.dll" reason="no_symbols" />
+    <skipped_module name="system.text.encodings.web.dll" path="system.text.encodings.web.dll" reason="no_symbols" />
+    <skipped_module name="system.reflection.emit.lightweight.dll" path="system.reflection.emit.lightweight.dll" reason="no_symbols" />
+    <skipped_module name="system.reflection.primitives.dll" path="system.reflection.primitives.dll" reason="no_symbols" />
+    <skipped_module name="system.reflection.emit.ilgeneration.dll" path="system.reflection.emit.ilgeneration.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.testplatform.build.dll" path="microsoft.testplatform.build.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.net.sdk.staticwebassets.tasks.dll" path="microsoft.net.sdk.staticwebassets.tasks.dll" reason="no_symbols" />
+    <skipped_module name="system.io.pipelines.dll" path="system.io.pipelines.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.net.sdk.razor.tasks.dll" path="microsoft.net.sdk.razor.tasks.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.build.tasks.codeanalysis.dll" path="microsoft.build.tasks.codeanalysis.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.build.tasks.git.dll" path="microsoft.build.tasks.git.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.sourcelink.common.dll" path="microsoft.sourcelink.common.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.sourcelink.github.dll" path="microsoft.sourcelink.github.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.sourcelink.gitlab.dll" path="microsoft.sourcelink.gitlab.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.sourcelink.azurerepos.git.dll" path="microsoft.sourcelink.azurerepos.git.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.sourcelink.bitbucket.git.dll" path="microsoft.sourcelink.bitbucket.git.dll" reason="no_symbols" />
+    <skipped_module name="vstest.console.dll" path="vstest.console.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.testplatform.coreutilities.dll" path="microsoft.testplatform.coreutilities.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.testplatform.platformabstractions.dll" path="microsoft.testplatform.platformabstractions.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.visualstudio.testplatform.objectmodel.dll" path="microsoft.visualstudio.testplatform.objectmodel.dll" reason="path_is_excluded" />
+    <skipped_module name="system.diagnostics.tracesource.dll" path="system.diagnostics.tracesource.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.visualstudio.testplatform.common.dll" path="microsoft.visualstudio.testplatform.common.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.testplatform.utilities.dll" path="microsoft.testplatform.utilities.dll" reason="path_is_excluded" />
+    <skipped_module name="system.collections.specialized.dll" path="system.collections.specialized.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.extensions.filesystemglobbing.dll" path="microsoft.extensions.filesystemglobbing.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.testplatform.crossplatengine.dll" path="microsoft.testplatform.crossplatengine.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.visualstudio.testplatform.client.dll" path="microsoft.visualstudio.testplatform.client.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.diagnostics.netcore.client.dll" path="microsoft.diagnostics.netcore.client.dll" reason="no_symbols" />
+    <skipped_module name="system.threading.tasks.extensions.dll" path="system.threading.tasks.extensions.dll" reason="no_symbols" />
+    <skipped_module name="system.diagnostics.stacktrace.dll" path="system.diagnostics.stacktrace.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.testplatform.extensions.blamedatacollector.dll" path="microsoft.testplatform.extensions.blamedatacollector.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.testplatform.extensions.eventlogcollector.dll" path="microsoft.testplatform.extensions.eventlogcollector.dll" reason="path_is_excluded" />
+    <skipped_module name="mscorlib.dll" path="mscorlib.dll" reason="path_is_excluded" />
+    <skipped_module name="system.xml.dll" path="system.xml.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.testplatform.testhostruntimeprovider.dll" path="microsoft.testplatform.testhostruntimeprovider.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.visualstudio.testplatform.extensions.html.testlogger.dll" path="microsoft.visualstudio.testplatform.extensions.html.testlogger.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.visualstudio.testplatform.extensions.trx.testlogger.dll" path="microsoft.visualstudio.testplatform.extensions.trx.testlogger.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.testplatform.communicationutilities.dll" path="microsoft.testplatform.communicationutilities.dll" reason="path_is_excluded" />
+    <skipped_module name="system.runtime.serialization.formatters.dll" path="system.runtime.serialization.formatters.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.testplatform.vstestconsole.translationlayer.dll" path="microsoft.testplatform.vstestconsole.translationlayer.dll" reason="path_is_excluded" />
+    <skipped_module name="testhost.dll" path="testhost.dll" reason="path_is_excluded" />
+    <skipped_module name="system.diagnostics.debug.dll" path="system.diagnostics.debug.dll" reason="no_symbols" />
+    <skipped_module name="system.runtime.extensions.dll" path="system.runtime.extensions.dll" reason="no_symbols" />
+    <skipped_module name="system.io.filesystem.dll" path="system.io.filesystem.dll" reason="no_symbols" />
+    <skipped_module name="system.data.common.dll" path="system.data.common.dll" reason="no_symbols" />
+    <skipped_module name="system.componentmodel.dll" path="system.componentmodel.dll" reason="no_symbols" />
+    <skipped_module name="nunit3.testadapter.dll" path="nunit3.testadapter.dll" reason="public_key_token_is_excluded" />
+    <skipped_module name="system.resources.resourcemanager.dll" path="system.resources.resourcemanager.dll" reason="no_symbols" />
+    <skipped_module name="nunit.engine.api.dll" path="nunit.engine.api.dll" reason="public_key_token_is_excluded" />
+    <skipped_module name="system.runtime.interopservices.runtimeinformation.dll" path="system.runtime.interopservices.runtimeinformation.dll" reason="no_symbols" />
+    <skipped_module name="nunit.engine.dll" path="nunit.engine.dll" reason="public_key_token_is_excluded" />
+    <skipped_module name="nunit.engine.core.dll" path="nunit.engine.core.dll" reason="public_key_token_is_excluded" />
+    <skipped_module name="testcentric.engine.metadata.dll" path="testcentric.engine.metadata.dll" reason="no_symbols" />
+    <skipped_module name="nunit.framework.dll" path="nunit.framework.dll" reason="public_key_token_is_excluded" />
+    <skipped_module name="moq.dll" path="moq.dll" reason="path_is_excluded" />
+    <skipped_module name="castle.core.dll" path="castle.core.dll" reason="no_symbols" />
+    <skipped_module name="system.reflection.emit.dll" path="system.reflection.emit.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.extensions.configuration.abstractions.dll" path="microsoft.extensions.configuration.abstractions.dll" reason="no_symbols" />
+    <skipped_module name="system.identitymodel.tokens.jwt.dll" path="system.identitymodel.tokens.jwt.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.identitymodel.tokens.dll" path="microsoft.identitymodel.tokens.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.identitymodel.logging.dll" path="microsoft.identitymodel.logging.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.extensions.configuration.dll" path="microsoft.extensions.configuration.dll" reason="no_symbols" />
+    <skipped_module name="system.security.cryptography.primitives.dll" path="system.security.cryptography.primitives.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.extensions.primitives.dll" path="microsoft.extensions.primitives.dll" reason="no_symbols" />
+    <skipped_module name="system.security.cryptography.algorithms.dll" path="system.security.cryptography.algorithms.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.identitymodel.jsonwebtokens.dll" path="microsoft.identitymodel.jsonwebtokens.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.bcl.cryptography.dll" path="microsoft.bcl.cryptography.dll" reason="no_symbols" />
+    <skipped_module name="microsoft.identitymodel.abstractions.dll" path="microsoft.identitymodel.abstractions.dll" reason="no_symbols" />
+  </skipped_modules>
+</results>

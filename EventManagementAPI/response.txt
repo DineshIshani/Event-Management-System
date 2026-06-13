@@ -1,0 +1,1 @@
+{"type":"https://tools.ietf.org/html/rfc9110#section-15.5.1","title":"One or more validation errors occurred.","status":400,"errors":{"$":["Expected end of string, but instead reached end of data. Path: $ | LineNumber: 0 | BytePositionInLine: 2."],"request":["The request field is required."]},"traceId":"00-a0d8c0e89eb1a556fc4a4022c5324004-b410b28de3a7b358-00"}
